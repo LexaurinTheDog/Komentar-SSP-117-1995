@@ -136,3 +136,180 @@ Pro výklad konkrétního ustanovení proto nestačí vyhledat samotný normativ
 | Zmocnění | určí; ustanoví; vydá | [§ 2b](https://e-sbirka.gov.cz/sb/1995/117#par_2b); [§ 30a](https://e-sbirka.gov.cz/sb/1995/117#par_30a); [§ 45](https://e-sbirka.gov.cz/sb/1995/117#par_45); [§ 59](https://e-sbirka.gov.cz/sb/1995/117#par_59); [§ 70](https://e-sbirka.gov.cz/sb/1995/117#par_70) |
 | Oprávnění a povinnost | právo na; má nárok; je povinen; je povinna | [§ 3](https://e-sbirka.gov.cz/sb/1995/117#par_3); [§ 30](https://e-sbirka.gov.cz/sb/1995/117#par_30); [§ 30a](https://e-sbirka.gov.cz/sb/1995/117#par_30a); [§ 54a](https://e-sbirka.gov.cz/sb/1995/117#par_54a); [§ 58](https://e-sbirka.gov.cz/sb/1995/117#par_58) |
 | Domněnky, fikce a účinkové konstrukce | považuje se za | [§ 7](https://e-sbirka.gov.cz/sb/1995/117#par_7); [§ 30b](https://e-sbirka.gov.cz/sb/1995/117#par_30b) |
+
+---
+
+<!-- VYKLAD-RIHA-MODALITY -->
+## Systematické zpracování právních modalit (rozšířený výklad)
+
+> Rozšířený, systematicky členěný rozbor modalit v předpisu zákon č. 117/1995 Sb., o státní sociální podpoře — doplňuje výše uvedený přehled. Klasifikace je provedena na doslovném znění citovaném v repu; judikatorní ilustrace pocházejí výhradně z místních zdrojů (složka [judikatura/](judikatura/README.md)). Souvislost se zásadami viz [ZASADY.md](ZASADY.md).
+
+### Teorie právních modalit — nauka
+
+Teorie práva rozlišuje modality **objektivní** a **subjektivní**. Objektivní (deontické) modality vyjadřují normativní kvalifikaci jednání z pohledu právního řádu jako celku: **příkaz** (jednání je povinné), **zákaz** (jednání je zapovězeno) a **dovolení** (jednání je právem aprobováno, aniž je uloženo). Tyto tři modality jsou vzájemně převoditelné — zákaz určitého jednání je logicky ekvivalentní příkazu opačného jednání a dovolení je negací zákazu. V předpisu o státní sociální podpoře, který je předpisem práva veřejného a zároveň dávkového, se objektivní modality objevují jak ve vztahu k adresátům dávek (příjemci, žadatelé), tak zejména ve vztahu k orgánům, které systém spravují.
+
+Zvláštní postavení mají **zmocňovací (kompetenční) normy**. Neukládají ani nezakazují chování v pravém smyslu, nýbrž zakládají a vymezují pravomoc a působnost veřejného orgánu — tj. *co* a *v jakém rozsahu* orgán smí či musí činit. V právu sociálního zabezpečení jsou kompetenční normy nosnou konstrukcí: určují soustavu orgánů (§ 2a), přenášejí výkon státní správy (§ 2b), zakládají diskreční oprávnění (prominutí podmínky, ustanovení zvláštního příjemce, odstranění tvrdosti) a rozdělují příslušnost v přechodných situacích (§ 74 a násl.). Diskreční zmocnění (výrazy typu „může prominout", „může rozhodnout") ponechává orgánu prostor pro uvážení, který je však vázán účelem zákona a zákazem libovůle; některá taková rozhodnutí zákon výslovně vylučuje ze soudního přezkumu (§ 73a).
+
+Subjektivní modality vyjadřují právní postavení jednotlivce: **oprávnění** (subjektivní právo, nárok) a jemu korelativně odpovídající **povinnost**. Ústředním institutem SSP je subjektivní nárok na dávku, jenž vzniká *ex lege* splněním zákonných podmínek (§ 49 odst. 1) a je korelátem povinnosti státu dávku poskytnout. Vedle toho zákon ukládá adresátům řadu povinností (ohlašovací, vrátit přeplatek, užít dávku ve prospěch oprávněného), jejichž porušení je podmínkou sankčních či nápravných následků.
+
+Svébytnou skupinou jsou **právní domněnky a fikce**. Domněnka (praesumptio) předpokládá existenci skutečnosti, dokud není prokázán opak (vyvratitelná), případně bez možnosti opaku (nevyvratitelná); fikce (fictio) prohlašuje za existující něco, o čem je známo, že tomu tak fakticky není. Obě techniky přesouvají či vylučují důkazní břemeno a slouží zjednodušení a předvídatelnosti dávkového řízení. SSP je jimi prostoupena: finguje se splnění podmínky soužití (§ 7 odst. 3), splnění podmínky osobní celodenní péče (§ 30b, § 31 odst. 3), rozšiřuje se pojem povinné školní docházky (§ 16) a konstruuje se přeplatek u částky původně vyplacené po právu (§ 54a).
+
+### Příkaz
+
+Příkaz ukládá adresátu konat určité jednání nebo přikazuje určitý postup jako právně nutný. V předpisu o SSP se příkazová modalita projevuje jednak jako **hmotněprávní pravidlo financování a výpočtu** (stát hradí náklady systému, rozhodný příjem se stanoví určeným způsobem, zahraniční příjem se započte v období výplaty), jednak jako **procesní a intertemporální imperativ** (postupuje se podle určených předpisů, dávka se vyplatí naposledy za určený měsíc). Typickými normativními výrazy jsou přítomný oznamovací způsob s významem imperativu — „hradí", „se stanoví", „se vyplatí", „zveřejní", „je povinen ohlásit".
+
+Značná část příkazů je soustředěna v přechodných ustanoveních (§ 74–79), kde příkaz plní funkci intertemporálního jádra: nároky vzniklé před rozhodným datem se posuzují a financují podle dosavadních (zrušených) předpisů, čímž se odděluje starý a nový režim. Tato ultraaktivita starého práva chrání legitimní očekávání adresátů a brání souběhu výplat za totéž období.
+
+Zvláštní podskupinou jsou příkazy ukládající povinnosti přímo adresátům dávek (ohlašovací povinnost dle § 61 odst. 1 s osmidenní lhůtou), jejichž porušení je hmotněprávní podmínkou vzniku odpovědnosti za přeplatek podle § 62. Zde příkaz a povinnost splývají — výraz „je povinen" současně vyjadřuje subjektivní povinnost i objektivní příkaz.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| § 1 odst. 2 | hradí | „Náklady na státní sociální podporu hradí stát." | Výlučně státní financování systému SSP ze státního rozpočtu. |
+| § 1 odst. 3 | se použije | „Tento zákon se použije na právní vztahy, které nejsou upraveny přímo použitelným předpisem Evropské unie" | Subsidiarita zákona vůči přímo použitelnému právu EU. |
+| § 2b odst. 3 | zveřejní | „Ministerstvo práce a sociálních věcí a Úřad práce České republiky zveřejní veřejnoprávní smlouvu na své úřední desce" | Publikační povinnost zajišťující transparentnost. |
+| § 4 | se stanoví | „Příjem rozhodný pro přiznání dávky uvedené v § 2 písm. b) se stanoví jako měsíční průměr příjmů rodiny" | Metodika výpočtu rozhodného příjmu. |
+| § 8 odst. 1 | berou se v úvahu | „berou se v úvahu osoby společně posuzované uvedené v § 7." | Napojení výpočtu životního minima na okruh dle § 7. |
+| § 10 odst. 3 | započte se | „Je-li příjem uvedený v odstavci 1 vyplácen ze zahraničí, započte se v tom rozhodném období, v němž byl vyplacen." | Časové zařazení zahraničního příjmu dle výplaty. |
+| § 46 odst. 2 | vyplatí se | „Porodné se vyplatí jednorázově." | Jednorázový způsob výplaty porodného. |
+| § 61 odst. 1 | je povinen ohlásit | „Příjemce dávky je povinen písemně ohlásit příslušné krajské pobočce Úřadu práce do osmi dnů změny ve skutečnostech rozhodných" | Ohlašovací povinnost v 8denní lhůtě. |
+| § 74 odst. 1 | platí předpisy platné před | „platí předpisy platné před 1. říjnem 1995." | Ultraaktivita starého práva pro dosavadní nároky. |
+| § 74 odst. 4 | se postupuje podle předpisů | „Při úhradě nákladů za dávky uvedené v odstavci 1 se postupuje podle předpisů platných před 1. říjnem 1995" | Financování přechodových dávek dle starých předpisů. |
+| § 75 odst. 1 | se vyplatí naposledy | „Dávky uvedené v § 74 odst. 1 písm. a) a d) se vyplatí naposledy za měsíc září 1995." | Poslední výplatní období starých dávek. |
+| § 77 odst. 3 | se hradí z prostředků | „Náklady na dávky uvedené v odstavci 1 se hradí z prostředků státní sociální podpory." | Integrace pozdních přechodových dávek do financování SSP. |
+
+- *NSS* [66 Ad 2/2025 - 46](judikatura/NSS-66-Ad-2-2025-46.md) — rozsudek, 12. 6. 2025; k příkazové (důkazní) povinnosti žadatele dle § 61 odst. 2
+  > „Povinnost žadatele o dávku doložit požadované podklady rozhodné pro její přiznání vyplývá dostatečně jednoznačně přímo z § 61 odst. 2 zákona č. 117/1995 Sb., o státní sociální podpoře."
+
+### Zákaz
+
+Zákaz zapovídá adresátu určité jednání nebo vylučuje určitý právní následek. V předpisu o SSP se zákazová modalita vyskytuje ve dvojí podobě: jako **ochranný zákaz** chránící sociální účel dávky (nepřevoditelnost nároku, zákaz exportu do ciziny) a jako **vylučující (negativní) podmínka** vymezující hranice nároku či pojmu (nezaopatřené dítě, jehož poživatelem invalidního důchodu třetího stupně nelze považovat; zákaz dvojího posuzování téže osoby ve více rodinách). Typickými výrazy jsou „nelze", „nesmí", „nemůže být", „se nevyplácejí", „nevzniká", „zaniká".
+
+Silnou skupinou jsou **prekluzivní zákazy** v přechodných ustanoveních (§ 76 a § 77 odst. 2), jež absolutní časovou mezí vylučují jakékoli zpětné přiznání nároku po uplynutí stanovených dat. Prekluze zde působí *ex lege* a bezvýjimečně — u státního vyrovnávacího příspěvku (§ 77 odst. 2) vede až k záměrnému vypuštění dávky z okruhu přechodově uznávaných nároků.
+
+Ochranný zákaz nepřevoditelnosti (§ 55) je kogentní: postoupení či zastavení nároku je absolutně neplatné, čímž se sociální dávka izoluje od dispozičních aktů oprávněného i od exekučního přístupu věřitelů. Územní zákaz exportu dávek (§ 60) je dnes významně prolomen aplikační předností koordinačního nařízení EU 883/2004, které v poměrech přeshraničního pohybu osob doložky bydliště i zákazy exportu překonává.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| § 2b odst. 1 | nejvýše v rozsahu | „držitel poštovní licence může vykonávat státní správu nejvýše v rozsahu těchto činností" | Taxativní omezení přenositelných činností; vyloučení rozhodovací pravomoci. |
+| § 7 odst. 1 | nemůže být posuzována | „Žádná z osob nemůže být posuzována jako oprávněná osoba nebo jako společně posuzovaná osoba současně ve více rodinách" | Zákaz dvojího posuzování a dvojího čerpání. |
+| § 11 odst. 2 | nelze považovat | „Za nezaopatřené dítě nelze však považovat dítě, které je poživatelem invalidního důchodu z důchodového pojištění pro invaliditu třetího stupně." | Negativní podmínka pojmu nezaopatřeného dítěte. |
+| § 30 odst. 3 písm. b) | nesmí přesáhnout | „zvolená výše rodičovského příspěvku nesmí přesáhnout 70 % 30násobku denního vyměřovacího základu měsíčně" | Horní strop měsíční výše dávky. |
+| § 30a odst. 3 | nárok nevzniká | „Je-li dítě rozhodnutím soudu svěřeno do pěstounské péče na přechodnou dobu, nárok na rodičovský příspěvek nevzniká." | Vyloučení nároku u přechodné pěstounské péče. |
+| § 55 | nelze postoupit ani dát do zástavy | „Nárok na dávky nelze postoupit ani dát do zástavy." | Kogentní ochranný zákaz dispozice s nárokem. |
+| § 60 | se nevyplácejí | „Dávky se do ciziny nevyplácejí." | Územní zákaz exportu, modifikovaný nař. EU 883/2004. |
+| § 76 | nárok zaniká nejpozději | „Nárok na dávky zaniká nejpozději uplynutím" | Absolutní prekluzivní mez dosavadních nároků. |
+| § 77 odst. 2 | nelze přiznat | „Nárok na dávku uvedenou v § 74 odst. 2 písm. e) nelze za dobu před 1. únorem 1996 přiznat, nebyl-li nárok na tuto dávku uplatněn před uvedeným dnem." | Absolutní prekluze státního vyrovnávacího příspěvku. |
+
+### Dovolení
+
+Dovolení právem aprobuje určité jednání, aniž je adresátu ukládá — ponechává mu volbu, zda a jak práva využije. V předpisu o SSP se dovolovací modalita objevuje jednak jako **procesní dispozice adresáta** (žádost lze podat předstihově, volbu výše lze měnit, rodiče se mohou dohodnout), jednak jako **fakultativní oprávnění orgánu** (držitel poštovní licence může vykonávat státní správu, OSSZ může posoudit zdravotní stav dítěte). Typickými výrazy jsou „může", „lze", „mohou", „není třeba".
+
+Zvláštní pozornost zasluhuje ochranné dovolení dle § 67 odst. 1 — možnost podat žádost nejdříve 60 dnů předem chrání oprávněnou osobu před ztrátou dávky opožděným uplatněním, avšak časově ji ohraničuje, aby se předešlo předčasnému uplatňování za neexistujících podmínek. Dovolení dle § 30 odst. 5 (změna volby výše rodičovského příspěvku) je rovněž časově limitováno, čímž se dispoziční volnost oprávněné osoby vyvažuje ochranou před spekulativním přepínáním výše čerpání.
+
+Dovolení v § 2b (přenos výkonu státní správy na držitele poštovní licence, uzavření smlouvy bez souhlasu nadřízeného orgánu, sjednání kompenzace) tvoří konzistentní blok fakultativních nástrojů organizace veřejné správy — zákon zde umožňuje, nikoli přikazuje, a ponechává správnímu uspořádání prostor pro efektivní zajištění výkonu.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| § 2b odst. 1 | může vykonávat | „Držitel poštovní licence může vykonávat státní správu podle tohoto zákona, uzavře-li s ním Ministerstvo práce a sociálních věcí veřejnoprávní smlouvu" | Fakultativní přenos omezeného výkonu státní správy. |
+| § 2b odst. 2 | není třeba souhlasu | „K uzavření veřejnoprávní smlouvy není třeba souhlasu nadřízeného správního orgánu." | Odchylka od § 162 správního řádu. |
+| § 2b odst. 4 | může stanovit | „Veřejnoprávní smlouva může stanovit finanční plnění, které získá držitel poštovní licence jako kompenzaci" | Možnost sjednat kompenzaci za výkon správy. |
+| § 7 odst. 3 písm. a) | mohou | „tuto dohodu mohou rodiče změnit vždy jen k prvnímu dni kalendářního čtvrtletí" | Volba společně posuzovaného rodiče při střídavé péči. |
+| § 30 odst. 5 | lze měnit | „Volbu výše rodičovského příspěvku lze měnit, nejdříve však po uplynutí 3 celých kalendářních měsíců po sobě jdoucích" | Časově omezená změna zvolené výše dávky. |
+| § 67 odst. 1 | lze podat | „Žádost lze podat nejdříve 60 dnů přede dnem, od kterého oprávněná osoba o dávku státní sociální podpory žádá." | Ochranné předstihové podání žádosti. |
+| § 79 odst. 2 | může posoudit | „Okresní správa sociálního zabezpečení může na základě uvedeného sdělení posoudit, zda dítě uvedené v odstavci 1 je dítě dlouhodobě těžce zdravotně postižené" | Diskreční aktualizace posudku dle nové klasifikace. |
+
+- *ÚS* [Pl.ÚS 31/09](judikatura/US-Pl-S-31-09.md) — nález, 9. 1. 2013; ke smyslu dovolené volby při čerpání rodičovského příspěvku (§ 30)
+  > „Nová právní úprava nároku na rodičovský příspěvek tak rodiči, který pečuje o malé dítě, má umožnit, aby se snáze rozhodl, jestli a po jakou dobu bude rodičovský příspěvek pobírat a také v jaké výši mu bude tato dávka poskytována."
+
+### Zmocnění
+
+Zmocňovací (kompetenční) normy zakládají a vymezují pravomoc a působnost orgánů státní sociální podpory. V předpisu tvoří nosnou organizační i rozhodovací konstrukci: určují dvoustupňovou soustavu orgánů (§ 2a), svěřují diskreční pravomoci (prominout podmínku trvalého pobytu, rozhodnout o odděleném posuzování, ustanovit zvláštního příjemce, odstranit tvrdost zákona, uložit pokutu) a rozdělují příslušnost v přechodném režimu (§ 74 odst. 3, § 75 odst. 3, § 77 odst. 1). Typickými výrazy jsou „vykonávají", „může prominout", „může rozhodnout", „určí", „ustanoví", „lze uložit pokutu", „je příslušný", „provede".
+
+Diskreční zmocnění (§ 3 odst. 6, § 7 odst. 5, § 30c odst. 3) ponechává orgánu prostor pro uvážení vázaný účelem zákona; některá taková rozhodnutí zákon vylučuje ze soudního přezkumu. Nejvyšší správní soud k tomu zdůraznil, že zákon o SSP obecně neupravuje odstranění tvrdosti při nesplnění hmotněprávních podmínek a že jedinou obdobnou výjimkou je právě prominutí podmínky trvalého pobytu, přičemž toto rozhodnutí je vyňato ze soudního přezkumu.
+
+Nápravné a sankční kompetence (§ 53 odst. 1 zpětný doplatek neprávem nízké dávky s tříletou hranicí, § 65a odst. 3 uložení pokuty) doplňují organizační zmocnění o nástroje k obnově zákonného stavu a k vynucení informačních povinností. Kompetenční normy v přechodných ustanoveních zachovávají institucionální kontinuitu — o včas uplatněných starých nárocích rozhodují a jejich výplatu provádějí orgány příslušné podle předchozích předpisů.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| § 2a | vykonávají státní správu | „Orgány státní sociální podpory, které vykonávají státní správu podle tohoto zákona, jsou" | Taxativní vymezení soustavy orgánů SSP. |
+| § 3 odst. 6 | může prominout | „Ministerstvo práce a sociálních věcí může v odůvodněných případech prominout podmínku trvalého pobytu." | Diskreční prominutí podmínky trvalého pobytu. |
+| § 7 odst. 5 | může rozhodnout | „Krajská pobočka Úřadu práce může při rozhodování o dávkách … rozhodnout, že se neposuzují jako osoby společně posuzované." | Prolomení fikce soužití rozhodnutím úřadu. |
+| § 30a odst. 2 | určí krajská pobočka Úřadu práce | „Nedohodnou-li se rodiče, určí krajská pobočka Úřadu práce … kterému z rodičů se rodičovský příspěvek přizná." | Určení příjemce dávky při absenci dohody. |
+| § 30c odst. 3 | může ministr rozhodnout | „může ministr práce a sociálních věcí na základě žádosti o odstranění tvrdosti zákona ve výjimečných případech" | Diskreční odstranění tvrdosti při úmrtí dítěte z vícerčat. |
+| § 45 odst. 4 | určí orgán | „Nedohodnou-li se manželé, určí orgán, který o porodném rozhoduje, kterému z manželů se porodné přizná." | Určení příjemce jediné dávky při souběhu. |
+| § 53 odst. 1 | se přizná nebo zvýší | „se přizná nebo zvýší … nejvýše však tři roky nazpět ode dne, kdy to orgán rozhodující o dávkách zjistil" | Nápravné zpětné doplacení s tříletou hranicí. |
+| § 59 odst. 2 | ustanoví zvláštního příjemce | „Krajská pobočka Úřadu práce namísto příjemců dávky uvedených v odstavci 1 ustanoví zvláštního příjemce v případech, kdy by se výplatou dávky dosavadnímu příjemci zřejmě nedosáhlo účelu" | Zásah do výplaty při nenaplnění účelu dávky. |
+| § 65a odst. 3 | lze uložit pokutu | „Za přestupek podle odstavce 1 lze uložit pokutu do 100 000 Kč" | Sankční zmocnění k uložení pokuty. |
+| § 74 odst. 3 | přiznají nebo o nich rozhodnou | „přiznají nebo o nich rozhodnou státní orgány, další právnické nebo fyzické osoby, které byly příslušné" | Zachování příslušnosti dosavadních orgánů. |
+| § 77 odst. 1 | je příslušný | „je příslušný k rozhodování o nich na základě písemné žádosti okresní úřad podle místa, kde je oprávněná osoba hlášena k trvalému pobytu" | Přenos příslušnosti u pozdě uplatněných nároků. |
+
+- *NSS* [4 Ads 90/2009 - 76](judikatura/NSS-4-Ads-90-2009-76.md) — rozsudek, 18. 11. 2009; k povaze diskrečního prominutí a jeho vynětí ze soudního přezkumu (§ 3 odst. 3, § 73a)
+  > „Zákon č. 117/1995 Sb. obecně neupravuje institut odstranění tvrdosti při nesplnění hmotněprávních podmínek pro nárok na některou z dávek státní sociální podpory. Jedinou výjimkou je možnost krajského úřadu prominutí podmínky trvalého pobytu v odůvodněných případech podle § 3 odst. 3 zákona č. 117/1995 Sb. Toto rozhodnutí je však vyloučeno ze soudního přezkumu (§ 73a zákona č. 117/1995 Sb.)"
+
+### Oprávnění a povinnost
+
+Oprávnění (subjektivní právo, nárok) a povinnost jsou korelativní modality: oprávnění jedné strany odpovídá povinnost strany druhé. V předpisu o SSP je ústředním oprávněním **subjektivní nárok na dávku**, jenž vzniká *ex lege* dnem splnění všech zákonných podmínek (§ 49 odst. 1), nezávisle na konstitutivním rozhodnutí orgánu; rozhodnutí má povahu deklaratorní. Nárok náleží pouze fyzickým osobám splňujícím podmínky pobytu a bydliště (§ 3 odst. 1), přičemž některé podmínky se u vymezených skupin (migrující pracovníci EU) neuplatní. Vedle nároku na dávku zakládá zákon procesní oprávnění — právo uplatnit námitky proti oznámení o dávce (§ 70 odst. 2), jímž se vynutí vydání přezkoumatelného rozhodnutí.
+
+Korelativně k oprávněním stojí **povinnosti adresátů**: povinnost užít dávku ve prospěch oprávněné osoby (§ 59 odst. 3), povinnost vrátit neprávem přijaté částky (§ 62 odst. 1) a jednorázové informační povinnosti plátců (§ 79 odst. 1). Přeplatkový institut § 62 odst. 1 je zaviněnou (nedbalostní) odpovědností — Nejvyšší správní soud dovodil, že ustanovení obsahuje vícero dílčích skutkových podstat, přičemž ne u všech je nutné prokazovat zavinění, a že zákon nepřipouští exkulpaci příjemce z povinnosti přeplatek vrátit.
+
+Vztah oprávnění a povinnosti je v systému SSP asymetrický v tom, že nárok na dávku je chráněn (nepřevoditelnost dle § 55, ochranné předstihové podání dle § 67 odst. 1), zatímco povinnosti adresátů jsou koncipovány jako podmínka odpovědnostních následků. Rozhraní obou tvoří ohlašovací povinnost (§ 61 odst. 1), jejíž porušení otevírá vznik přeplatku.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| § 3 odst. 1 | náleží | „Dávky státní sociální podpory náleží při splnění dále stanovených podmínek pouze fyzické osobě" | Subjektivní nárok pouze fyzických osob. |
+| § 3 odst. 2 písm. l) | se neuplatní | „Podmínka bydliště se neuplatní u osob uvedených v písmenu l)." | Výjimka z podmínky bydliště pro migrující pracovníky EU. |
+| § 30 odst. 1 | má nárok | „Rodič, který po celý kalendářní měsíc osobně celodenně a řádně pečuje o dítě, které je nejmladší v rodině, má nárok na rodičovský příspěvek" | Nárok při kumulativních podmínkách péče. |
+| § 44 odst. 1 | nárok na porodné má | „Nárok na porodné má žena, která porodila své první nebo druhé živé dítě, nepřevyšuje-li rozhodný příjem v rodině součin částky životního minima rodiny a koeficientu 2,70." | Příjmově testovaný nárok na porodné. |
+| § 49 odst. 1 | nárok vzniká | „Nárok na dávku vzniká dnem splnění všech podmínek stanovených tímto zákonem." | Vznik nároku *ex lege*, nezávisle na rozhodnutí orgánu. |
+| § 70 odst. 2 | lze uplatnit námitky | „Proti postupu uvedenému v odstavci 1 lze uplatnit námitky do 15 dnů ode dne výplaty" | Procesní opravný prostředek proti oznámení. |
+| § 59 odst. 3 | jsou povinni použít | „Osoby uvedené v odstavci 1 a zvláštní příjemce jsou povinni dávku použít ve prospěch oprávněné osoby." | Účelová vázanost dávky. |
+| § 62 odst. 1 | je povinen vrátit | „je povinen částky neprávem přijaté vrátit" | Zaviněná odpovědnost za vrácení přeplatku. |
+| § 79 odst. 1 | jsou povinny sdělit | „jsou povinny do 10. listopadu 1995 okresní správě sociálního zabezpečení, která vydala posudek" | Jednorázová informační povinnost plátců. |
+
+- *NSS* [4 Ads 96/2009 - 93](judikatura/NSS-4-Ads-96-2009-93.md) — rozsudek, 2. 12. 2009; ke struktuře odpovědnosti za přeplatek a roli zavinění (§ 62 odst. 1)
+  > „Ustanovení § 62 odst. 1 zákona č. 117/1995 Sb. obsahuje vícero dílčích skutkových podstat vzniku odpovědnosti za přeplatek, přičemž ne u všech z nich lze výkladem dovodit nutnost prokazování prvku zavinění."
+- *NSS* [30 Ad 2/2025 - 49](judikatura/NSS-30-Ad-2-2025-49.md) — rozsudek, 1. 7. 2025; k tomu, že okruh oprávněných osob je věcí sociální politiky a zákonodárné vůle
+  > „rozsah státní sociální podpory a vymezení okruhu osob, které mohou při splnění zákonných podmínek z podpory státu benefitovat, je záležitostí sociální politiky státu, tedy prioritně moci zákonodárné, nikoliv moci soudní."
+
+### Domněnky a fikce
+
+Domněnky a fikce jsou normativní techniky, jimiž zákon konstruuje či předpokládá právně významné skutečnosti nezávisle na skutkovém stavu, a tím přesouvá nebo vylučuje důkazní břemeno. V předpisu o SSP převažují **fikce** — právní konstrukce prohlašující určitou skutečnost za existující bez ohledu na realitu. Nejvýraznější je fikce splnění podmínky soužití a společného hrazení nákladů (§ 7 odst. 3), která u vymezených vztahů (rodiče a děti, manželé) vylučuje dokazování faktického soužití; Nejvyšší správní soud k tomu poukázal, že rozhodovací oprávnění úřadu podle § 7 odst. 5 slouží právě k zamezení negativního vlivu těchto zákonných domněnek.
+
+Druhou skupinou jsou **fikce splnění podmínky péče** (§ 30b odst. 1, § 31 odst. 3), jež taxativním katalogem situací pokládají podmínku osobní celodenní péče za splněnou, i když fakticky splněna nebyla, a **fikce rozšiřující pojem** (§ 16 odst. 1 rozšíření povinné školní docházky). Zvláštní povahu má fikce příjmu — jak uvedl Nejvyšší správní soud, jejím smyslem je stanovit minimální hranici, pod kterou rozhodný příjem OSVČ nesmí klesnout.
+
+Třetí skupinou jsou **konstruktivní a intertemporální fikce**: fingovaný přeplatek u částky původně vyplacené po právu jako sankce za zanedbání školní docházky (§ 54a odst. 1), vyloučení přeplatku při přečerpání u vícerčat (§ 30c odst. 2) a fikce včasného uplatnění nároků vzniklých dnem účinnosti (§ 78, „platí obdobně"). Blanketní odkaz § 5 („považují se") přejímá obsah pojmu příjem z jiného zákona, čímž zajišťuje jednotnost příjmového testu.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+|---|---|---|---|
+| § 5 | považují se | „Za příjem se pro účely stanovení rozhodného příjmu podle tohoto zákona považují příjmy, které se považují za příjmy … podle zákona o dávce státní sociální pomoci." | Blanketní odkaz zajišťující jednotnost příjmového testu. |
+| § 7 odst. 3 | se považuje vždy za splněnou | „Podmínka, že osoby spolu trvale žijí a společně uhrazují náklady na své potřeby, se považuje vždy za splněnou" | Nevyvratitelná fikce soužití u vymezených vztahů. |
+| § 16 odst. 1 | považuje se též | „Za povinnou školní docházku se pro účely tohoto zákona považuje též" | Fingované rozšíření pojmu povinné školní docházky. |
+| § 30b odst. 1 | se považuje za splněnou | „se považuje za splněnou i v kalendářním měsíci, v němž" | Katalog situací fingujících splnění podmínky péče. |
+| § 30c odst. 2 | nepovažuje se za přeplatek | „nepovažuje se tato situace za přeplatek na dávce" | Vyloučení přeplatku při přečerpání u vícerčat. |
+| § 31 odst. 3 | se též považuje za splněnou | „Podmínka osobní celodenní péče se též považuje za splněnou a rodičovský příspěvek náleží, jestliže" | Rozšíření fikce péče o docházku a výdělečnou činnost. |
+| § 54a odst. 1 | je přeplatkem | „Rozdíl mezi částkou 22 800 Kč a zbývající částkou rodičovského příspěvku … je přeplatkem na rodičovském příspěvku, který je rodič povinen vrátit." | Fikce přeplatku jako sankce za zanedbání docházky. |
+| § 78 | platí obdobně | „Vznikne-li nárok na dávky podle tohoto zákona dnem jeho účinnosti, platí pro přiznání dávek § 51 odst. 3 obdobně." | Fikce včasného uplatnění nároků vzniklých dnem účinnosti. |
+
+- *NSS* [4 Ads 90/2009 - 76](judikatura/NSS-4-Ads-90-2009-76.md) — rozsudek, 18. 11. 2009; ke smyslu zákonné fikce příjmu (§ 5 odst. 7)
+  > „K tomu Nejvyšší správní soud uvádí, že podstatou zákonné fikce příjmu (§ 5 odst. 7 zákona č. 117/1995 Sb.) je stanovení minimální hranice, pod kterou rozhodný příjem OSVČ rozhodný pro výpočet dávek státní sociální podpory nesmí klesnout"
+
+### Modality v systému předpisu — jak se v klíčových institutech kombinují
+
+V **institutu rodiny a společně posuzovaných osob** (§ 7) se prolínají tři modality: fikce soužití (§ 7 odst. 3, „se považuje vždy za splněnou") zjednodušuje dokazování, zákaz dvojího posuzování (§ 7 odst. 1, „nemůže být posuzována") brání multiplikaci nároků a diskreční zmocnění (§ 7 odst. 5, „může rozhodnout") umožňuje úřadu fikci prolomit, prokáže-li se oddělené soužití. Institut tak spojuje předvídatelnost s korekčním ventilem. Nejvyšší správní soud zdůraznil, že okruh společně posuzovaných osob je nutnou součástí výkladu pojmu „rodina" a je taxativně vymezen.
+
+V **institutu rodičovského příspěvku** (§ 30 a násl.) se oprávnění (§ 30 odst. 1, „má nárok") kombinuje s dovolením volby výše (§ 30 odst. 5, „lze měnit") ohraničeným zákazovým stropem (§ 30 odst. 3 písm. b), „nesmí přesáhnout"), s fikcemi splnění podmínky péče (§ 30b, § 31 odst. 3) a s kompetenčním zmocněním rozhodnout při absenci dohody rodičů (§ 30a odst. 2, „určí krajská pobočka Úřadu práce"). Sankčně-nápravnou vrstvu doplňuje fingovaný přeplatek při zanedbání školní docházky (§ 54a odst. 1).
+
+V **přeplatkovém a nápravném institutu** se povinnost vrátit neprávem přijaté částky (§ 62 odst. 1) váže na porušení ohlašovacího příkazu (§ 61 odst. 1), zatímco opačným směrem působí nápravné zmocnění zpětně doplatit neprávem nízkou dávku (§ 53 odst. 1). Ochranné zákazy (§ 55 nepřevoditelnost, § 60 zákaz exportu) izolují nárok od dispozičních aktů a — v mezích práva EU — od výplaty do ciziny.
+
+V **přechodném režimu** (§ 74–79) se příkaz ultraaktivity starého práva (§ 74 odst. 1) kombinuje s prekluzivními zákazy (§ 76, § 77 odst. 2), s kompetenčním zachováním příslušnosti dosavadních orgánů (§ 74 odst. 3, § 75 odst. 3, § 77 odst. 1) a s fikcí včasného uplatnění nároků vzniklých dnem účinnosti (§ 78). Financování se štěpí: přechodové dávky dle starých předpisů (§ 74 odst. 4), pozdní přechodové dávky z prostředků SSP (§ 77 odst. 3).
+
+### Přehledová tabulka — modalita → typické normativní výrazy → reprezentativní ustanovení
+
+| Modalita | Typické normativní výrazy | Reprezentativní ustanovení |
+|---|---|---|
+| Příkaz | hradí; se stanoví; započte se; se vyplatí; zveřejní; je povinen ohlásit; platí předpisy platné před | § 1 odst. 2; § 4; § 10 odst. 3; § 46 odst. 2; § 61 odst. 1; § 74 odst. 1 |
+| Zákaz | nelze; nesmí přesáhnout; nemůže být posuzována; se nevyplácejí; nevzniká; zaniká nejpozději | § 7 odst. 1; § 30 odst. 3 písm. b); § 55; § 60; § 76; § 77 odst. 2 |
+| Dovolení | může; lze; mohou; není třeba | § 2b odst. 1; § 30 odst. 5; § 67 odst. 1; § 79 odst. 2 |
+| Zmocnění | vykonávají státní správu; může prominout; může rozhodnout; určí; ustanoví; lze uložit pokutu; je příslušný | § 2a; § 3 odst. 6; § 7 odst. 5; § 30a odst. 2; § 53 odst. 1; § 59 odst. 2; § 77 odst. 1 |
+| Oprávnění a povinnost | náleží; má nárok; nárok vzniká; lze uplatnit námitky; je povinen vrátit; jsou povinni použít | § 3 odst. 1; § 30 odst. 1; § 49 odst. 1; § 70 odst. 2; § 59 odst. 3; § 62 odst. 1 |
+| Domněnky a fikce | považují se; se považuje vždy za splněnou; považuje se též; je přeplatkem; platí obdobně | § 5; § 7 odst. 3; § 16 odst. 1; § 30b odst. 1; § 54a odst. 1; § 78 |
