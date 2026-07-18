@@ -68,6 +68,54 @@ V textu konsolidovaného znění zákona § 50 chybí — byl zrušen, aniž by 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=425f086358a4f0dabb0b generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 49
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Nárok na dávku vzniká dnem splnění všech podmínek stanovených tímto zákonem.
+>
+> (2) Nárok na výplatu dávky vzniká splněním podmínek stanovených tímto zákonem pro vznik nároku na dávku a na její výplatu a podáním žádosti o přiznání dávky.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=425f086358a4f0dabb0b -->
+
 ### § 51 — Výše dávky při střídání nároků v průběhu kalendářního měsíce; minimální výše dávky
 
 > **§ 51**
@@ -123,6 +171,54 @@ Za měsíc, v němž se střídají výměry téže dávky, náleží vždy vyš
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=3d5f625daa132764c098 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 51
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Splňuje-li oprávněná osoba po část kalendářního měsíce nárok na dávku podle tohoto zákona v nižší výměře a po část tohoto kalendářního měsíce nárok na tutéž dávku ve vyšší výměře, náleží za kalendářní měsíc dávka ve výši odpovídající vyšší výměře dávky.
+>
+> (2) Nedosahují-li dávky za kalendářní měsíc částky 50 Kč, náležejí v této částce.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=3d5f625daa132764c098 -->
+
 ### § 52 — Nové posouzení nároku při změně skutečností
 
 > **§ 52**
@@ -175,6 +271,52 @@ Dávky SSP nejsou fixovány rozhodnutím o přiznání — sledují skutkový st
 **Typicky rozhodné důkazy / podklady:** ohlášení změny s datem doručení, doklady o změně (odhlášení pobytu, rozsudek, potvrzení o příjmu), přehled výplat, záznam o dni zjištění orgánem.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=f4d7b0bae1e57e06a48f generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 52
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> Změní-li se v období, na něž byla dávka přiznána, okruh společně posuzovaných osob nebo jiné skutečnosti rozhodné pro nárok na dávku nebo její výši, posoudí se nově nárok na dávku a její výši ke dni, ke kterému k takové změně došlo. Pro změnu dávky a její výplatu platí § 53 odst. 3.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 53
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f4d7b0bae1e57e06a48f -->
 
 ### § 53 — Přiznání, zvýšení, snížení a odnětí dávky při nesprávném postupu
 
@@ -264,6 +406,82 @@ Dávky SSP nejsou fixovány rozhodnutím o přiznání — sledují skutkový st
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=d0be330b212218c866dc generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 53
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Dávka neprávem
+>
+> - a) přiznaná v nižší částce, než v jaké náleží,
+>
+> - b) nevyplácená nebo vyplacená v nižší částce, než v jaké náleží,
+>
+> - c) odepřená, nebo
+>
+> - d) přiznaná od pozdějšího data, než od jakého náleží,
+>
+> se přizná nebo zvýší, a to ode dne, od něhož dávka nebo její zvýšení náleží, nejvýše však tři roky nazpět ode dne, kdy to orgán rozhodující o dávkách zjistil, nebo ode dne, kdy o zvýšení dávky nebo o přiznání dávky oprávněná osoba požádala.
+>
+> (2) Dávka neprávem
+>
+> - a) přiznaná,
+>
+> - b) vyplácená, nebo
+>
+> - c) vyplácená ve vyšší částce, než v jaké náleží,
+>
+> se odejme nebo se její výplata zastaví nebo sníží, a to dnem následujícím po dni, jímž uplynulo období, za které již byla vyplacena. Ustanovení [[#§ 62|§ 62]] zůstává nedotčeno.
+>
+> (3) Došlo-li podle [[#§ 52|§ 52]] k novému posouzení nároku na dávku nebo její výši, dávka se
+>
+> - a) přizná, vyplatí nebo se její výše zvýší, a to zpětně nejvýše tři měsíce ode dne, kdy orgán rozhodující o dávce zjistil, že je třeba nově nárok na dávku nebo její výši posoudit, nebo kdy oprávněná osoba o přiznání dávky, její výplatu nebo zvýšení požádá, nebo
+>
+> - b) odejme, její výplata se zastaví nebo se její výše sníží, a to ode dne následujícího po dni, jimž uplynulo období, za které již byla dávka vyplacena.
+>
+> Ustanovení [[#§ 62|§ 62]] zůstává nedotčeno.
+>
+> (4) Dojde-li ke změně částky nebo částek uvedených v [[#§ 8|§ 8]], upraví se výše dávky ode dne této změny.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 62, § 52, § 8
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=d0be330b212218c866dc -->
+
 ### § 54 — Zánik nároku; prekluzivní lhůty
 
 > **§ 54**
@@ -341,6 +559,66 @@ Hmotný nárok na dávky SSP časem nezaniká; zanikají však (i) výplatní n�
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=c06333dcca6a112efaa0 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 54
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Nárok na dávku nezaniká uplynutím času, není-li tímto zákonem stanoveno jinak.
+>
+> (2) Nárok na výplatu dávky nebo její části, jde-li o rodičovský příspěvek zaniká uplynutím tří měsíců ode dne, od kterého dávka nebo její část náleží; to neplatí, jde-li o případ uvedený v § 53 odst. 1 a v § 62 odst. 4. Lhůta podle předchozí věty neplyne po dobu řízení o dávce.
+>
+> (3) Nárok na dávku uvedenou v § 2 písm. b) nebo c) zaniká, nebyl-li uplatněn do jednoho roku
+>
+> - a) ode dne narození dítěte, jde-li o porodné podle [[#§ 44|§ 44]],
+>
+> - b) ode dne převzetí dítěte do péče, jde-li o porodné podle [[#§ 45|§ 45]],
+>
+> - c) ode dne pohřbení podle zvláštního právního předpisu48a), jde-li o pohřebné podle [[#§ 47|§ 47]].
+>
+> Roční lhůta neplatí, jde-li o případ uvedený v § 53 odst. 1.
+>
+> (4) Je-li oprávněná osoba ve vazbě nebo ve výkonu trestu odnětí svobody nebo ve výkonu ochranného opatření zabezpečovací detence, zaniká jí nárok na dávku ode dne následujícího po uplynutí prvního kalendářního měsíce vazby nebo výkonu trestu odnětí svobody nebo výkonu ochranného opatření zabezpečovací detence. Navazuje-li na dobu vazby doba výkonu trestu odnětí svobody nebo výkonu ochranného opatření zabezpečovací detence, obě doby se pro stanovení kalendářního měsíce podle předchozí věty sčítají. Ustanovení věty první neplatí, jde-li o nároky za dobu přede dnem, od něhož podle věty první nárok na dávku zaniká nebo jde-li o nárok na rodičovský příspěvek odsouzené ženy po dobu, po kterou pečuje o dítě na základě povolení, které jí bylo vydáno na žádost, aby ve výkonu trestu měla u sebe a starala se o své dítě podle zvláštního právního předpisu48b). Ustanovení věty první neplatí také, jde-li o nárok na rodičovský příspěvek ženy po dobu, po kterou tato ve výkonu vazby má u sebe své dítě a stará se o něj podle zvláštního právního předpisu48d).
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 53, § 62, § 2, § 44, § 45, § 47
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=c06333dcca6a112efaa0 -->
+
 ### § 54a — Zvláštní ustanovení o důsledcích neplnění povinné školní docházky dítěte
 
 > **§ 54a**
@@ -406,6 +684,56 @@ Pravomocný správní trest za neplnění školní docházky staršího dítěte
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=fc6aac361d12c8a61baf generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 54a — Zvláštní ustanovení o důsledcích neplnění povinné školní docházky dítěte
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Jestliže byl alespoň jednomu z rodičů pravomocně uložen správní trest podle zvláštního právního předpisu za neplnění povinností souvisejících s řádným plněním povinné školní docházky staršího dítěte v rodině, tak se z celkové částky rodičovského příspěvku, který náleží rodiči z titulu péče o nejmladší dítě v rodině, odečítá částka 22 800 Kč. Jestliže počínaje kalendářním měsícem následujícím po kalendářním měsíci, ve kterém nabylo právní moci rozhodnutí o uložení správního trestu uvedené ve větě první, již je nárok na částku rodičovského příspěvku nižší než 22 800 Kč, odečte se tato zbývající částka od celkové částky rodičovského příspěvku. Rozdíl mezi částkou 22 800 Kč a zbývající částkou rodičovského příspěvku podle věty druhé je přeplatkem na rodičovském příspěvku, který je rodič povinen vrátit.
+>
+> (2) Rodič pobírající rodičovský příspěvek v případech, kdy jemu nebo druhému z rodičů byl pravomocným rozhodnutím uložen správní trest podle zvláštního právního předpisu, je povinen písemně oznámit orgánu státní sociální podpory, který mu vyplácí rodičovský příspěvek, že jemu nebo druhému z rodičů byl pravomocným rozhodnutím uložen správní trest za neplnění povinností souvisejících s plněním povinné školní docházky dítěte v rodině, a to do 8 dnů po nabytí právní moci tohoto rozhodnutí.
+>
+> (3) Orgán, který pravomocně rozhodl o uložení správního trestu rodiči za neplnění povinností souvisejících s plněním povinné školní docházky dítěte podle zvláštního právního předpisu, je povinen písemně oznámit orgánu státní sociální podpory, který rodiči vyplácí rodičovský příspěvek, že tento správní trest uložil, a to do 8 dnů po nabytí právní moci tohoto rozhodnutí.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=fc6aac361d12c8a61baf -->
+
 ## Díl druhý — Přechod nároku na dávky
 
 ### § 55 — Nepřevoditelnost nároku na dávky
@@ -454,6 +782,52 @@ Nárok na dávku SSP nelze postoupit ani zastavit; takové smlouvy jsou absolutn
 **Typicky rozhodné důkazy / podklady:** předložené smlouvy o postoupení/zástavě, korespondence s krajskou pobočkou, doklady o výplatách dávky.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=a550dce2960d7c30cb95 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 55
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> Nárok na dávky nelze postoupit ani dát do zástavy.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=a550dce2960d7c30cb95 -->
 
 ### § 56 — Přechod nároku na dávky po smrti oprávněné osoby
 
@@ -512,6 +886,56 @@ Zemře-li oprávněná osoba po podání žádosti, řízení nekončí — ze z
 **Typicky rozhodné důkazy / podklady:** úmrtní list, žádost s datem podání, spisové podklady o společně posuzovaných osobách, evidence splatných a nevyplacených částek.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=b86e035535c7da7d38dc generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 56
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Zemřela-li oprávněná osoba po uplatnění nároku na dávku, vstupují do dalšího řízení o dávce a nabývají nárok na částky splatné do dne smrti oprávněné osoby stejným dílem osoby, k nimž bylo přihlíženo při stanovení rozhodného příjmu podle [[#§ 7|§ 7]], jde-li o dávku poskytovanou v závislosti na výši příjmu, a v ostatních případech osoby uvedené v § 7 odst. 2.
+>
+> (2) Byla-li dávka přiznána před smrtí oprávněné osoby, vyplatí se splatné částky, které nebyly vyplaceny do dne smrti oprávněné osoby, stejným dílem osobám uvedeným v odstavci 1.
+>
+> (3) Nároky na dávky podle tohoto zákona nejsou předmětem dědictví.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 7
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=b86e035535c7da7d38dc -->
 
 ## Díl třetí — Výplata dávek
 
@@ -577,6 +1001,56 @@ Rodičovský příspěvek se vyplácí měsíčně pozadu s maximální lhůtou 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=02dec090d64ced82dd67 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 57
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Rodičovský příspěvek se vyplácí měsíčně, a to po uplynutí kalendářního měsíce, za který náležel, a to nejpozději do konce kalendářního měsíce následujícího po tomto měsíci. Nedosahuje-li dávka částky 100 Kč měsíčně, vyplácí se po uplynutí kalendářního čtvrtletí, za které dávka náležela, a to nejpozději do konce kalendářního měsíce následujícího po tomto kalendářním čtvrtletí. Krajská pobočka Úřadu práce se může dohodnout s příjemcem dávky, že bude dávku, která nedosahuje částky 100 Kč měsíčně, vyplácet za delší období, než je uvedeno v předchozí větě; sjednané delší období nesmí přesáhnout dobu jednoho roku a dávka se v takovém případě vyplatí nejpozději do konce kalendářního měsíce následujícího po tomto období.
+>
+> (2) Dávky uvedené v § 2 písm. b) a c) se vyplácejí nejpozději do konce kalendářního měsíce následujícího po měsíci, v němž byla dávka přiznána.
+>
+> (4) Výše dávky se zaokrouhluje na celé koruny nahoru.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 2
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=02dec090d64ced82dd67 -->
+
 ### § 58 — Výplata dávek krajskou pobočkou Úřadu práce; změna místní příslušnosti
 
 > **§ 58**
@@ -638,6 +1112,56 @@ Dávku vyplácí pobočka, která o ní rozhoduje; při stěhování zákon zaji
 **Typicky rozhodné důkazy / podklady:** ohlášení změny bydliště, předávací dokumentace mezi pobočkami, žádost o změnu způsobu výplaty s datem doručení, evidence splátek.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=a6c0028fb2a03f6d828e generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 58
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Dávky vyplácí krajská pobočka Úřadu práce, která je příslušná k rozhodování o dávkách.
+>
+> (2) Dojde-li v době, ve které je vyplácena dávka uvedená v § 2 písm. a) bodech 1 a [[#§ 2|2]], § 2 písm. b) bodu 1 ke změně místní příslušnosti podle § 66 odst. 2, zastaví krajská pobočka Úřadu práce, která byla před touto změnou k výplatě dávky příslušná, výplatu dávky, a to nejpozději do konce kalendářního měsíce následujícího po měsíci, v němž se o změně místní příslušnosti dozvěděla. Krajská pobočka Úřadu práce uvedená v předchozí větě předá krajské pobočce Úřadu práce příslušné podle § 66 odst. 2 podklady, na jejichž základě byla dávka přiznána. Příslušná krajská pobočka Úřadu práce vyplácí dávku od měsíční splátky následující po měsíci, v němž byla dávka zastavena.
+>
+> (3) Dávka se vyplácí v české měně převodem na platební účet určený příjemcem dávky, nebo poštovním poukazem, a to podle rozhodnutí příjemce dávky. Oprávněná osoba je povinna v žádosti uvést, kterým z uvedených způsobů jí má být dávka vyplácena. Požádá-li příjemce dávky o změnu způsobu výplaty dávky, je krajská pobočka Úřadu práce povinna provést změnu způsobu výplaty dávky od kalendářního měsíce následujícího po měsíci, v němž byla žádost o změnu výplaty doručena.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 2, § 66
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=a6c0028fb2a03f6d828e -->
 
 ### § 59 — Příjemce dávky; zvláštní příjemce
 
@@ -713,6 +1237,68 @@ Oprávněná osoba a příjemce nemusejí splývat: za nezletilé přijímají d
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=8c7dcf5d93fd6a2b06a9 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 59
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Příjemcem dávky je oprávněná osoba. Namísto oprávněné osoby je příjemcem dávky
+>
+> - a) zákonný zástupce nebo opatrovník oprávněné osoby, pokud nejde o případy uvedené v písmenech b) až d),
+>
+> - b) jiná osoba, jíž byla nezletilá oprávněná osoba svěřena do péče na základě rozhodnutí příslušného orgánu, pokud nejde o případy uvedené v písmenech c) a d),
+>
+> - c) osoba, která má nezletilou oprávněnou osobu v přímém zaopatření, jde-li o výplatu dávky podle § 19 odst. 2, nejde-li o případ uvedený v písmenu d),
+>
+> - d) ústav (zařízení) pro péči o děti nebo mládež, je-li nezletilá oprávněná osoba v plném přímém zaopatření tohoto ústavu (zařízení).
+>
+> (2) Krajská pobočka Úřadu práce namísto příjemců dávky uvedených v odstavci 1 ustanoví zvláštního příjemce v případech, kdy by se výplatou dávky dosavadnímu příjemci zřejmě nedosáhlo účelu, kterému má dávka sloužit, nebo nemůže-li oprávněná osoba výplatu přijímat. Souhlas oprávněné osoby s ustanovením zvláštního příjemce se vyžaduje jen v případě, že oprávněná osoba nemůže výplatu přijímat; souhlas této osoby se nevyžaduje, pokud vzhledem ke svému zdravotnímu stavu podle vyjádření ošetřujícího lékaře nemůže tento souhlas podat.
+>
+> (3) Osoby uvedené v odstavci 1 a zvláštní příjemce jsou povinni dávku použít ve prospěch oprávněné osoby. Zvláštní příjemce ustanovený oprávněné osobě, která nemůže výplatu přijímat, používá dávku podle pokynů oprávněné osoby s výjimkou osoby, která vzhledem ke svému zdravotnímu stavu nemůže tyto pokyny udělovat.
+>
+> (4) Krajská pobočka Úřadu práce může ustanovit zvláštním příjemcem jen fyzickou nebo právnickou osobu, která s ustanovením souhlasí.
+>
+> (5) Příspěvek na bydlení nebo jeho část lze použít bez souhlasu příjemce k přímé úhradě nákladů na bydlení, a to tak, že plátce příspěvku jej poukazuje pronajímateli nebo poskytovateli služeb nebo poskytovateli energií. V případě, že vlastník jednotky jako poskytovatel služeb neuhradil společenství vlastníků jednotek zálohu za služby spojené s užíváním bytu a příspěvek do fondu oprav, považuje se pro účely tohoto zákona za poskytovatele služeb nájemci společenství vlastníků jednotek.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 19
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=8c7dcf5d93fd6a2b06a9 -->
+
 ### § 60 — Zákaz výplaty do ciziny
 
 > **§ 60**
@@ -760,6 +1346,52 @@ Zákaz výplaty do ciziny platí dnes jen ve vztahu ke třetím státům mimo do
 **Typicky rozhodné důkazy / podklady:** doklady o bydlišti a výdělečné činnosti v jednotlivých státech, potvrzení zahraniční instituce o pobíraných rodinných dávkách, koordinační formuláře, údaje o pobytu dítěte.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=1e87518c2dbac77c73bd generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 60
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> Dávky se do ciziny nevyplácejí.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=1e87518c2dbac77c73bd -->
 
 ## Hlava druhá — Povinnosti a odpovědnost
 
@@ -846,6 +1478,64 @@ Příjemce hlásí změny do 8 dnů písemně; na poučenou výzvu musí osvěd�
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=fb05fc5be09ff24c15ca generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 61
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Příjemce dávky je povinen písemně ohlásit příslušné krajské pobočce Úřadu práce do osmi dnů změny ve skutečnostech rozhodných pro trvání nároku na dávku, její výši nebo výplatu.
+>
+> (2) Byl-li žadatel o dávku nebo příjemce dávky vyzván příslušným orgánem státní sociální podpory, aby osvědčil skutečnosti rozhodné pro nárok na dávku, její výši nebo výplatu, je povinen této výzvě vyhovět, a to ve lhůtě do osmi dnů ode dne doručení výzvy, neurčil-li orgán státní sociální podpory delší lhůtu; neučiní-li tak v určené lhůtě, může být výplata dávky zastavena, dávka může být odejmuta nebo nepřiznána, jestliže byl žadatel o dávku nebo příjemce dávky ve výzvě na tento následek prokazatelně upozorněn.
+>
+> (3) Osoba společně posuzovaná je povinna v souvislosti s řízením o dávce
+>
+> - a) osvědčit skutečnosti rozhodné pro nárok na dávku, její výši nebo výplatu,
+>
+> - b) písemně ohlásit krajské pobočce Úřadu práce změny ve skutečnostech, které osvědčila podle písmene a).
+>
+> (4) Osoba společně posuzovaná je povinna splnit povinnosti uvedené v odstavci 3 písm. a) na požádání oprávněné osoby. Pokud osoba společně posuzovaná odmítne splnit povinnosti uvedené v odstavci 3 písm. a), je krajská pobočka Úřadu práce povinna vyzvat společně posuzovanou osobu, aby tyto povinnosti splnila do osmi dnů ode dne vyzvání; krajská pobočka Úřadu práce může s osobou společně posuzovanou dohodnout pro splnění uvedených povinností dobu delší než osm dnů. Povinnost uloženou v odstavci 3 písm. b) je osoba společně posuzovaná povinna splnit do osmi dnů ode dne, kdy ke změně skutečností došlo.
+>
+> (5) Je-li dávka nebo její výše podmíněna nepříznivým zdravotním stavem oprávněné osoby nebo společně posuzované osoby, jsou oprávněná osoba nebo tato společně posuzovaná osoba povinny podrobit se vyšetření zdravotního stavu nebo jinému odbornému vyšetření, jsou-li příslušným orgánem státní sociální podpory k tomu vyzvány, a to ve lhůtě stanovené orgánem, který uvedenou povinnost uložil. Výplata dávky může být zastavena nebo dávka může být odejmuta, jestliže se osoba, jejíž zdravotní stav je třeba zjistit, nepodrobí vyšetření zdravotního stavu nebo jinému odbornému vyšetření a příjemce dávky byl ve výzvě na tento následek upozorněn.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=fb05fc5be09ff24c15ca -->
+
 ### § 62 — Přeplatky na dávkách; povinnost vrátit
 
 > **§ 62**
@@ -924,6 +1614,62 @@ Přeplatek se vrací jen při zavinění (nesplnění povinnosti, vědomé přij
 **Typicky rozhodné důkazy / podklady:** potvrzení o příjmech a mzdové listy, ohlášení (či jejich absence), doručenky výzev, evidence výplat s daty, rozhodnutí o přeplatku s vyčíslením.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=ed8a59b7e44315d36192 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 62
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Příjemce dávky, který nesplnil některou jemu uloženou povinnost nebo přijal dávku nebo její část, ačkoliv musel z okolností předpokládat, že byla vyplacena neprávem nebo ve vyšší částce, než náležela, nebo jinak způsobil, že dávka byla vyplacena neprávem nebo v nesprávné výši, je povinen částky neprávem přijaté vrátit; to neplatí, jde-li o přeplatek na rodičovském příspěvku. Jestliže byl rodiči vyplacen rodičovský příspěvek a nebyly přitom splněny podmínky nároku na tento příspěvek, je rodič povinen vrátit krajské pobočce Úřadu práce vyplacené částky rodičovského příspěvku, které mu nenáležely.
+>
+> (2) Jestliže osoba s oprávněnou osobou společně posuzovaná způsobila, že dávka byla vyplacena neprávem nebo v nesprávné výši, a v důsledku toho vznikl přeplatek na dávce, je tato osoba povinna jej nahradit.
+>
+> (3) Jestliže oprávněná osoba i osoba společně s ní posuzovaná způsobily přeplatek na dávce, odpovídají za vrácení přeplatku na dávce společně a nerozdílně. Oprávněná osoba a osoba s ní společně posuzovaná se vzájemně vypořádají podle míry zavinění. Spory o vzájemném vypořádání mezi těmito osobami rozhodují soudy.48d) Podle tohoto ustanovení se postupuje, nejde-li o případ uvedený v § 63a odst. 2.
+>
+> (4) Přeplatek na rodičovském příspěvku nevzniká za dobu, po kterou byl rodiči vyplacen rodičovský příspěvek z důvodu péče o dítě, které přestalo být nejmladším dítětem v rodině, pokud na tuto dobu rodiči náležel rodičovský příspěvek z důvodu péče o později narozené dítě, které se stalo nejmladším dítětem v rodině, a to v případech, kdy není nárok na jednorázovou výplatu částky rodičovského příspěvku podle § 30a odst. 1. Částka rodičovského příspěvku, která nenáležela proto, že dítě přestalo být nejmladším dítětem v rodině, a částka rodičovského příspěvku, která náležela z důvodu péče o dítě, které se později stalo nejmladším dítětem v rodině, se zúčtují; uvedená zúčtovaná částka se započte do celkové částky náležející z důvodu péče o dítě v rodině, které se stalo později nejmladším dítětem v rodině.
+>
+> (5) Povinnost vrátit přeplatek na dávce nevzniká, jestliže tento přeplatek nepřesahuje částku 300 Kč u jednoho druhu dávky.
+>
+> (6) O povinnosti vrátit dávku nebo její část podle odstavců 1 až 3 rozhoduje krajská pobočka Úřadu práce, která dávku vyplácí nebo naposledy vyplácela. Toto rozhodnutí lze vydat nejpozději do 5 let ode dne, kdy byla dávka vyplacena. Tato lhůta se nevztahuje na možnost vydání dalšího rozhodnutí v téže věci. Přeplatky vybírá krajská pobočka Úřadu práce, která o povinnosti vrátit přeplatek rozhodla.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 63a, § 30a
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=ed8a59b7e44315d36192 -->
 
 ## Díl druhý — Povinnosti státních orgánů a dalších osob
 
@@ -1005,6 +1751,68 @@ Třetí osoby (zaměstnavatelé, banky, školy, správce daně aj.) jsou povinny
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=5ebd79dc0018800b19a4 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 63
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Státní orgány, další právnické osoby a fyzické osoby, vyjma příjemců dávek, oprávněných osob a osob společně posuzovaných (dále jen „povinná osoba“), jsou povinny na výzvu příslušného orgánu státní sociální podpory, který o dávce rozhoduje nebo ji vyplácí nebo na požádání žadatele o dávku a osoby společně posuzované, sdělit bezplatně údaje rozhodné podle tohoto zákona pro nárok na dávku, její výši nebo výplatu; jde-li však o údaje týkající se zdravotního stavu vyžádané orgánem státní sociální podpory a nejde o případy posouzení dlouhodobě nepříznivého zdravotního stavu podle zákona upravujícího organizaci a provádění sociálního zabezpečení58), platí o úhradě zdravotních výkonů poskytovaných poskytovateli zdravotních služeb zvláštní předpisy.19)
+>
+> (2) Poskytnutí údajů podle odstavce 1 správcem daně z příjmů není porušením povinnosti mlčenlivosti podle [[daňového řádu|daňového řádu]].
+>
+> (3) Ministerstvo práce a sociálních věcí může s povinnou osobou uzavřít dohodu, na jejímž základě budou orgány státní sociální podpory činit výzvy podle odstavce 1 a povinná osoba bude sdělovat rozhodné údaje výhradně prostřednictvím informačního systému. Výzva orgánu státní sociální podpory ke sdělení rozhodných údajů učiněná prostřednictvím informačního systému je doručena okamžikem, kdy se do informačního systému přihlásí povinná osoba. Za přihlášení povinné osoby do informačního systému se považuje i automatizovaný přístup povinné osoby do informačního systému technickými prostředky bez účasti fyzické osoby. Nepřihlásí-li se do informačního systému povinná osoba ve lhůtě 3 dnů od učinění výzvy, považuje se tato výzva za doručenou posledním dnem této lhůty. Lhůta pro splnění povinnosti povinné osoby činí 8 dnů ode dne doručení výzvy prostřednictvím informačního systému, neurčil-li orgán státní sociální podpory delší lhůtu. Dohoda podle věty první musí obsahovat
+>
+> - a) specifikaci, formát a strukturu výzev a sdělovaných údajů,
+>
+> - b) způsob přihlašování a jeho zaznamenávání a ověřování v rámci informačního systému.
+>
+> (4) Jestliže je podle odstavce 1 vyzván zaměstnavatel k doručení potvrzení o výši rozhodného příjmu uvedeného v [[§ 4|§ 4]] zákona [[o dávce státní sociální pomoci|o dávce státní sociální pomoci]] oprávněné osoby nebo osoby s ní společně posuzované v rozhodném období, je povinen doručit toto potvrzení orgánu státní sociální podpory do 8 dnů ode dne doručení výzvy, neurčil-li orgán státní sociální podpory delší lhůtu. Má-li zaměstnavatel zpřístupněnu datovou schránku79), je povinen potvrzení o výši rozhodného příjmu doručit pouze dálkovým přístupem datovou zprávou do datové schránky určené orgánem státní sociální podpory nebo využitím informačního systému. Zaměstnavatel je povinen doručit potvrzení podle věty druhé podle specifikace komunikace mezi orgánem státní sociální podpory a zaměstnavatelem a ve formátu, s obsahem a strukturou datové zprávy, které stanoví Ministerstvo práce a sociálních věcí vyhláškou. Nesplňuje-li potvrzení o výši příjmu tyto podmínky, nepřihlíží se k němu; orgán státní sociální podpory je povinen upozornit zaměstnavatele, který mu doručil potvrzení o výši příjmu, které nesplňuje tyto podmínky, na tuto skutečnost a na to, že se k tomuto potvrzení nepřihlíží.
+>
+> (5) Ministerstvo práce a sociálních věcí je správcem informačního systému o dávkách státní sociální podpory a jejich výši, o poživatelích těchto dávek a žadatelích o tyto dávky a osobách s nimi společně posuzovaných. Právnické a fyzické osoby jsou povinny poskytovat Ministerstvu práce a sociálních věcí údaje ze svých informačních systémů, jedná-li se o údaje nezbytné pro vedení informačního systému o dávkách státní sociální podpory, a to způsobem a ve lhůtách určených Ministerstvem práce a sociálních věcí. Orgány státní sociální podpory jsou oprávněny zpracovávat údaje potřebné pro rozhodování o dávkách státní sociální podpory a jejich výplatu včetně osobních údajů, a to v elektronické podobě způsobem umožňujícím dálkový přístup a zároveň zajišťujícím ochranu osobních údajů. Veškeré údaje, které jsou vedeny v informačním systému o dávkách státní sociální podpory, jsou součástí Jednotného informačního systému práce a sociálních věcí61).
+>
+> (6) Ministerstvo práce a sociálních věcí zajišťuje pro provádění zákona na vlastní náklady aplikační program automatizovaného zpracování údajů, potřebný pro rozhodování o dávkách, jejich výplatu a jejich kontrolu a poskytuje tento aplikační program orgánům státní sociální podpory. Orgány státní sociální podpory jsou povinny při řízení o dávkách, při jejich výplatě a kontrole tyto aplikační programy používat.
+>
+> (7) Orgány státní sociální podpory jsou povinny zajistit uložení všech údajů z informačního systému, které byly získány na základě zpracování údajů o státní sociální podpoře (odstavec 4), a všech písemností a spisů týkajících se pravomocně ukončených správních řízení o dávkách státní sociální podpory po dobu 15 kalendářních let následujících po kalendářním roce, v němž došlo k pravomocnému ukončení takového správního řízení nebo k poslednímu uložení údajů do informačního systému. Pro účely tohoto zákona se písemností rozumí písemnost podle zvláštního právního předpisu.19g)
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 4
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=5ebd79dc0018800b19a4 -->
+
 ### § 63a — Odpovědnost dalších fyzických nebo právnických osob
 
 > **§ 63a**
@@ -1062,6 +1870,54 @@ Třetí osoba, která nepředložením nebo nesprávností údajů způsobí př
 **Typicky rozhodné důkazy / podklady:** vadné potvrzení, mzdové listy a zúčtovací doklady, výzva pobočky, výpočtové listy dávky, evidence výplat.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=ce2676449522f6b87744 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 63a — Odpovědnost dalších fyzických nebo právnických osob
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Jestliže další fyzická nebo právnická osoba (§ 63 odst. 1) nepředložily na výzvu orgánu státní sociální podpory údaje potřebné pro nárok na dávku, její výši nebo výplatu nebo jestliže tyto údaje byly nesprávné, a v důsledku toho vznikl přeplatek na dávce, jsou další fyzické nebo právnické osoby povinny jej nahradit. Věta první se vztahuje i na státní orgány, jde-li o plnění jejich povinností podle [[#§ 63|§ 63]] jako zaměstnavatele osoby, jejíž údaje se pro nárok nebo výši dávky zjišťují. Ustanovení § 62 odst. 5 a § 62 odst. 6 věta první platí zde obdobně.
+>
+> (2) Jestliže přeplatek na dávce způsobily osoby uvedené v odstavci 1 a osoby uvedené v [[#§ 61|§ 61]], odpovídají krajské pobočce Úřadu práce, která dávku vyplatila, za vrácení přeplatku na dávce společně a nerozdílně. Ustanovení § 62 odst. 3 věta druhá a třetí a odst. 4 a [[#§ 6|6]] platí zde obdobně.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 63, § 62, § 61, § 6
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=ce2676449522f6b87744 -->
 
 ### § 64 — Povinnost mlčenlivosti a sdílení informací
 
@@ -1145,6 +2001,76 @@ Věřitelé s pravomocnou a vykonatelnou pohledávkou mají právo zjistit, zda 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=3e075e4275e3e4754bdf generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 64
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Zaměstnanci České republiky jsou povinni zachovávat mlčenlivost o skutečnostech, se kterými se seznámili při provádění státní sociální podpory nebo v přímé souvislosti s ním, pokud se dále nestanoví jinak. Tato povinnost trvá i po skončení pracovního vztahu. Povinnosti zachovávat mlčenlivost mohou být uvedení zaměstnanci zproštěni pouze tím, v jehož zájmu tuto povinnost mají, a to písemně s uvedením rozsahu a účelu.
+>
+> (2) Údaje týkající se oprávněných osob nebo příjemců dávky, státních orgánů nebo jiných fyzických nebo právnických osob, které se orgány státní sociální podpory při své činnosti dozvědí, sdělují jiným subjektům, jen stanoví-li tak zvláštní zákon20) nebo tento zákon; jinak mohou tyto údaje sdělit jiným subjektům jen se souhlasem oprávněné osoby nebo příjemce dávky, státního orgánu nebo jiných fyzických nebo právnických osob.
+>
+> (3) Orgány státní sociální podpory jsou povinny na žádost poskytovat
+>
+> - a) orgánům sociálního zabezpečení49) a obecním úřadům údaje potřebné pro rozhodování o dávkách nemocenského pojištění, důchodového pojištění a o dalších sociálních dávkách a orgánům sociálního zabezpečení posuzujícím zdravotní stav podle podle zvláštního právního předpisu58) údaje o nezaopatřenosti dítěte, obecním úřadům a krajským úřadům a Úřadu pro mezinárodněprávní ochranu dětí údaje potřebné pro účely sociálně-právní ochrany dětí,
+>
+> - b) správcům daně50) údaje potřebné k vyměření a vymáhání daní,
+>
+> - c) zdravotním pojišťovnám51) údaje potřebné pro stanovení pojistného na veřejné zdravotní pojištění,
+>
+> - d) orgánům činným v trestním řízení53) údaje potřebné pro trestní řízení,
+>
+> - e) soudům a správním orgánům údaje potřebné pro občanské soudní řízení a správní řízení,
+>
+> - f) orgánům oprávněným podle zvláštního zákona54) ke kontrole činností orgánů státní sociální podpory údaje potřebné k provádění této kontroly,
+>
+> - g) Českému statistickému úřadu údaje potřebné pro vedení statistických registrů, s výjimkou údajů týkajících se jednotlivých osob.
+>
+> (4) Orgány státní sociální podpory jsou povinny poskytnout veřejnému ochránci práv, ochránci práv dětí, jejich zástupci a jimi pověřeným zaměstnancům Kanceláře veřejného ochránce práv a ochránce práv dětí informace, které si vyžádají v souvislosti s plněním úkolů při výkonu jim svěřené působnosti podle zvláštního zákona.
+>
+> (5) Zobecněné informace a souhrnné údaje, které orgány státní sociální podpory získají při své činnosti, mohou být bez uvedení konkrétních jmenných údajů využívány zaměstnanci těchto orgánů při vědecké, publikační a pedagogické činnosti nebo Ministerstvo práce a sociálních věcí pro analytickou a koncepční činnost.
+>
+> (6) Krajská pobočka Úřadu práce, která je příslušná k rozhodování o dávce, je povinna na žádost fyzické nebo právnické osoby, která prokáže, že má vůči jiné osobě podle pravomocného a vykonatelného rozhodnutí splatnou pohledávku, sdělit písemně, zda tato jiná osoba je poživatelem dávky podle tohoto zákona a v jaké výši je tato dávka vyplácena.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=3e075e4275e3e4754bdf -->
+
 ### § 64a — Koordinace s právem EU a mezinárodní výměna informací
 
 > **§ 64a**
@@ -1209,6 +2135,62 @@ MPSV předává ČSSZ data o dávkách SSP pro účely koordinace. ČSSZ jako st
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=e85856f183992311dce8 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 64a
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Orgány státní sociální podpory jsou oprávněny získávat a zpracovávat údaje potřebné pro rozhodování o dávkách státní sociální podpory a obdobných dávkách v cizině v souvislosti s plněním úkolů vyplývajících pro ně z práva Evropské unie1), a to v rozsahu nezbytném pro plnění těchto úkolů.
+>
+> (2) Pro povinnost státních orgánů a dalších právnických a fyzických osob sdělovat Ministerstvu práce a sociálních věcí a příslušným institucím v cizině údaje nezbytné pro plnění úkolů vyplývajících pro Ministerstvo práce a sociálních věcí a pro tyto instituce z práva Evropské unie1), a to včetně údajů o dávkách obdobných dávkám státní sociální podpory poskytovaným z ciziny, platí § 63 odst. 5 věta druhá obdobně.
+>
+> (3) Údaje získané orgány státní sociální podpory podle odstavců 1 a [[#§ 2|2]] jsou součástí informačního systému uvedeného v § 63 odst. 5.
+>
+> (4) Ministerstvo práce a sociálních věcí poskytuje
+>
+> - a) České správě sociálního zabezpečení ze svých informačních systémů údaje o datu přiznání, druhu a výši dávky státní sociální podpory pro plnění úkolů vyplývajících pro ni z práva Evropské unie1), a z mezinárodních smluv o sociálním zabezpečení; uvedené údaje se poskytují v elektronické podobě způsobem umožňujícím dálkový přístup,
+>
+> - b) na žádost dalším orgánům příslušným plnit úkoly vyplývající pro ně z práva Evropské unie1) údaje v oblasti státní sociální podpory nezbytné pro plnění těchto úkolů, a to v rozsahu nezbytném pro plnění těchto úkolů.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 63, § 2
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=e85856f183992311dce8 -->
+
 ## Díl třetí — Kontrolní činnost
 
 ### § 65 — Kontrolní oprávnění orgánů SSP
@@ -1262,6 +2244,54 @@ Orgány SSP kontrolují správnost podkladů a plnění informačních povinnost
 **Typicky rozhodné důkazy / podklady:** pověření ke kontrole, kontrolní protokol s námitkami, mzdové listy vs. vydaná potvrzení, korespondence s kontrolovanou osobou.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=e77a17d74fd040dcf3fc generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 65 — Kontrolní činnost
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Orgány státní sociální podpory mají právo přezkoumat správnost a úplnost podkladů předložených právnickými a fyzickými osobami uvedenými v [[#§ 63|§ 63]] v řízení o dávce státní sociální podpory. Právo přezkoumat správnost a úplnost podkladů podle věty první se nevztahuje na podklady předložené jinými státními orgány, není-li dále stanoveno jinak.
+>
+> (2) Zaměstnanci zařazení v orgánech státní sociální podpory uvedených v odstavci 1 větě první pověření provedením kontroly mají oprávnění kontrolovat u právnických nebo fyzických osob plnění povinností uložených v [[#§ 63|§ 63]]. Jde-li o banky, týká se oprávnění kontrolovat podle věty první jen povinností, které banka plní podle [[#§ 63|§ 63]] jako zaměstnavatel osoby, jejíž údaje se pro nárok nebo výši dávky zjišťují. Věta druhá platí obdobně pro oprávnění kontrolovat státní orgán, který plní povinnosti podle [[#§ 63|§ 63]] jako zaměstnavatel osoby, jejíž údaje se pro nárok nebo výši dávky zjišťují.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 63
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=e77a17d74fd040dcf3fc -->
 
 ## Díl čtvrtý — Přestupky
 
@@ -1319,6 +2349,56 @@ Orgány SSP kontrolují správnost podkladů a plnění informačních povinnost
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=7c350952b4f326842bbf generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 65a
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Fyzická osoba, s výjimkou osob uvedených v odstavci 2, se dopustí přestupku tím, že nesplní povinnost sdělit podle § 63 odst. 1 bezplatně údaje rozhodné podle tohoto zákona pro nárok na dávku, její výši nebo výplatu nebo nesplní povinnost doručit ve stanovené lhůtě potvrzení podle § 63 odst. 3 dálkovým přístupem datovou zprávou do datové schránky určené orgánem státní sociální podpory nebo využitím informačního systému podle specifikace komunikace a ve formátu, s obsahem a strukturou datové zprávy stanovenými podle § 63 odst. 3.
+>
+> (2) Fyzická osoba, kterou je oprávněná osoba, osoba společně posuzovaná nebo příjemce dávky, se dopustí přestupku tím, že se nepodrobí ve stanovené lhůtě vyšetření zdravotního stavu nebo jinému odbornému vyšetření v případech uvedených v § 61 odst. 5.
+>
+> (3) Za přestupek podle odstavce 1 lze uložit pokutu do 100 000 Kč a za přestupek podle odstavce 2 lze uložit pokutu do 10 000 Kč.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 63, § 61
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=7c350952b4f326842bbf -->
+
 ### Oddíl 2 — Přestupky právnických osob a podnikajících fyzických osob
 
 ### § 65b — Přestupky právnických osob a podnikajících fyzických osob
@@ -1373,6 +2453,56 @@ Právnické osoby a podnikající fyzické osoby odpovídají objektivně za inf
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=688efa63442e63d7cd9a generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 65b
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Právnická osoba nebo podnikající fyzická osoba se dopustí přestupku tím, že nesplní povinnost sdělit podle § 63 odst. 1 bezplatně údaje rozhodné podle tohoto zákona pro nárok na dávku, její výši nebo výplatu nebo nesplní povinnost doručit ve stanovené lhůtě potvrzení podle § 63 odst. 3 dálkovým přístupem datovou zprávou do datové schránky určené orgánem státní sociální podpory nebo využitím informačního systému podle specifikace komunikace a ve formátu, s obsahem a strukturou datové zprávy stanovenými podle § 63 odst. 3.
+>
+> (2) Je-li právnická osoba nebo podnikající fyzická osoba příjemcem dávky, dopustí se přestupku, jestliže nesplní ohlašovací povinnost uvedenou v § 61 odst. 1 nebo nesplní povinnost vyhovět výzvě podle § 61 odst. 2.
+>
+> (3) Za přestupek podle odstavců 1 a [[#§ 2|2]] lze uložit pokutu do 100 000 Kč.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 63, § 61, § 2
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=688efa63442e63d7cd9a -->
+
 ### Oddíl 3 — Společná ustanovení
 
 ### § 65c — Příslušnost k řízení o přestupcích
@@ -1425,6 +2555,56 @@ K přestupkům dle SSP je příslušný orgán SSP funkčně spjatý s porušeno
 **Typicky rozhodné důkazy / podklady:** výzvy s identifikací vyzývajícího orgánu, dávkový spis, záznamy o nesplnění povinnosti.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=4e3fc9daf0985b2aeb42 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 65c
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> K řízení o přestupcích je příslušný
+>
+>   - a) orgán státní sociální podpory, který ke sdělení údajů vyzval, jde-li o přestupek podle § 65a odst. 1 a § 65b odst. 1,
+>
+>   - b) orgán státní sociální podpory, kterému měly být rozhodné skutečnosti sděleny nebo osvědčeny, nebo který vyzval k vyšetření zdravotního stavu nebo jinému odbornému vyšetření, jde-li o přestupky podle § 65a odst. 2.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 65a, § 65b
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=4e3fc9daf0985b2aeb42 -->
 
 ## Hlava třetí — Organizace a řízení
 
@@ -1490,6 +2670,58 @@ O dávkách rozhodují krajské pobočky ÚP ČR; místní příslušnost se ř�
 **Typicky rozhodné důkazy / podklady:** nájemní/ubytovací smlouvy, potvrzení školy a lékaře, pracovní smlouva, doklad o hlášeném pobytu, místní šetření.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=b4f45b2e9fb12f7d1af8 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 66 — Orgány rozhodující o dávkách
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) O dávkách rozhodují krajské pobočky Úřadu práce.
+>
+> (2) Místní příslušnost krajské pobočky Úřadu práce se řídí, pokud tento zákon nestanoví jinak,
+>
+> - a) místem, kde oprávněná osoba na území České republiky bydlí,
+>
+> - b) nelze-li místo určit podle písmene a), jiným místem, kde je hlášena k trvalému pobytu podle zvláštních právních předpisů77).
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=b4f45b2e9fb12f7d1af8 -->
 
 ## Díl druhý — Řízení o dávkách
 
@@ -1565,6 +2797,60 @@ Zákon speciálně upravuje zastoupení jako odchylku od SŘ. Zvláštností je 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=90bb87627daaa8a938a2 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 67 — Zahájení řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Řízení o přiznání dávky se zahajuje na základě písemné žádosti oprávněné osoby podané příslušné krajské pobočce Úřadu práce na tiskopisu předepsaném Ministerstvem práce a sociálních věcí. Žádost lze podat nejdříve 60 dnů přede dnem, od kterého oprávněná osoba o dávku státní sociální podpory žádá.
+>
+> (2) Řízení o změně výše již přiznané dávky nebo o jejím odnětí nebo o zastavení její výplaty se zahajuje na návrh oprávněné osoby nebo z moci úřední krajskou pobočkou Úřadu práce. Řízení se nevede v případě změny výše dávky, jejího odnětí nebo zastavení výplaty dávky podle [[#§ 61|§ 61]] a v případě výplaty rozdílu mezi výší rodičovského příspěvku a dávek nemocenského pojištění podle § 30b odst. 3. Řízení o změně výše dávky a řízení o zastavení její výplaty se nevede v případě vyplacení zbývající částky rodičovského příspěvku podle § 30 odst. 6 a § 30a odst. 1.
+>
+> (3) Řízení o volbě nároku podle [[#§ 30|§ 30]] se zahajuje na základě písemné žádosti oprávněné osoby, pokud tato osoba o volbu nároku nepožádala v písemné žádosti o přiznání rodičovského příspěvku.
+>
+> (4) Pokud není oprávněná osoba svéprávná55) jednají za ni její zákonní zástupci, není-li dále stanoveno jinak. Je-li nezletilá oprávněná osoba svěřena na základě rozhodnutí příslušného orgánu do péče jiné osoby, zastupuje ji v řízení o dávkách namísto zákonného zástupce tato osoba. Je-li nezletilá oprávněná osoba v plném přímém zaopatření ústavu (zařízení) pro péči o děti nebo mládež, zastupuje tuto osobu v řízení o dávkách tento ústav (zařízení). Jde-li o rodičovský příspěvek nebo porodné, má právo jednat v řízení o tuto dávku i nezletilý rodič starší 16 let a může mu být tato dávka vyplácena. Brání-li zletilé oprávněné osobě duševní porucha samostatně právně jednat, může ji v řízení o dávkách zastupovat člen domácnosti, jehož oprávnění k zastupování této osoby bylo schváleno soudem72).
+>
+> (5) Byla-li uzavřena veřejnoprávní smlouva podle § 2b odst. 1, lze žádost podle odstavců 1 až 3 podat též v kterékoliv provozovně držitele poštovní licence. Řízení o žádosti je v případech uvedených ve větě první zahájeno dnem podání žádosti v provozovně držitele poštovní licence.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 61, § 30b, § 30, § 30a, § 2b
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=90bb87627daaa8a938a2 -->
+
 ### § 68a — Použití technických nosičů dat jako podkladů
 
 > **§ 68a**
@@ -1611,6 +2897,52 @@ V řízeních SSP jsou elektronické a digitalizované kopie rovnocenné origin�
 **Typicky rozhodné důkazy / podklady:** předložené kopie s metadaty, originály/ověřené opisy po výzvě, vyjádření třetích osob k obsahu listin.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=6bc4b575642659df106f generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 68a
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> V řízení o dávkách podle tohoto zákona lze jako podklady pro vydání rozhodnutí použít záznamy na technických nosičích dat, mikrografické záznamy, tištěné produkty optického archivačního systému a tištěné nebo fotografické produkty jiné výpočetní techniky místo originálu listiny, podle jehož obsahu byly pořízeny. Orgán státní sociální podpory vyzve osobu, která předložila kopii listiny, k předložení originálu nebo úředně ověřeného opisu nebo kopie listiny, má-li pochybnosti o pravosti předložené kopie.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=6bc4b575642659df106f -->
 
 ### § 68b — Podání a jiné úkony
 
@@ -1662,6 +2994,54 @@ Podání dle SSP lze činit i na kterékoli poště (při existenci veřejnoprá
 **Typicky rozhodné důkazy / podklady:** podací stvrzenka pošty, elektronické potvrzení o podání, zveřejněný elektronický formulář, text veřejnoprávní smlouvy.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=331966f6bbc40b894018 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 68b — Podání a jiné úkony
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Byla-li uzavřena veřejnoprávní smlouva podle § 2b odst. 1, lze podání podle tohoto zákona činit též v kterékoliv provozovně držitele poštovní licence. Podání vůči příslušné krajské pobočce Úřadu práce je v případech uvedených ve větě první učiněno dnem, kdy bylo přijato v provozovně držitele poštovní licence.
+>
+> (2) Je-li podle tohoto zákona pro podání nebo jiný úkon předepsán tiskopis, lze podání nebo jiný úkon učinit též jako digitální úkon81), pokud Ministerstvo práce a sociálních věcí zveřejnilo příslušný tiskopis v elektronické podobě nebo elektronický formulář.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 2b
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=331966f6bbc40b894018 -->
 
 ### § 68c — Účastníci řízení
 
@@ -1720,6 +3100,60 @@ Podání dle SSP lze činit i na kterékoli poště (při existenci veřejnoprá
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=7dc354238dd3d05c9bcd generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 68c — Účastníci řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> V řízení o dávku podle tohoto zákona jsou účastníky řízení
+>
+> - a) oprávněná osoba,
+>
+> - b) příjemce dávky ([[#§ 59|§ 59]]),
+>
+> - c) osoba společně s oprávněnou osobou posuzovaná, další fyzická nebo právnická osoba, jde-li o řízení o přeplatku na dávce podle [[#§ 62|§ 62]] a [[#§ 63a|63a]],
+>
+> - d) fyzická nebo právnická osoba, jde-li o rozhodnutí o ustanovení zvláštního příjemce podle [[#§ 59|§ 59]].
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 59, § 62, § 63a
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=7dc354238dd3d05c9bcd -->
+
 ### § 68d — Vyjádření k podkladům pro rozhodnutí
 
 > **§ 68d**
@@ -1770,6 +3204,54 @@ V řízeních SSP odpadá seznamování s podklady, pochází-li podklady od sam
 **Typicky rozhodné důkazy / podklady:** výpisy z JISPSV s časovými razítky, podklady předložené účastníkem, výzva dle § 61 odst. 2 s poučením, spisový přehled podkladů rozhodnutí.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=2d0a645dfa099229c6b0 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 68d — Vyjádření k podkladům pro rozhodnutí
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Povinnost orgánu státní sociální podpory dát účastníku řízení před vydáním rozhodnutí možnost vyjádřit se k podkladům rozhodnutí neplatí, bude-li rozhodnutí vydáváno pouze na základě podkladů, které orgánu státní sociální podpory předložil tento účastník řízení nebo osoba s ním společně posuzovaná, nebo údajů, které jsou vedeny v Jednotném informačním systému práce a sociálních věcí, anebo jedná-li se o situace uvedené v § 61 odst. 2.
+>
+> (2) V případech uvedených v odstavci 1 může být prvním úkonem orgánu státní sociální podpory v řízení vydání rozhodnutí ve věci, jedná-li se o řízení vedené z moci úřední.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 61
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=2d0a645dfa099229c6b0 -->
 
 ### § 69 — Vydávání rozhodnutí; taxativní výčet
 
@@ -1845,6 +3327,68 @@ Písemné rozhodnutí se v SSP vydává jen v taxativních případech — vždy
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=d96e8cac32e207a2d0f5 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 69 — Vydávání rozhodnutí
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Písemné rozhodnutí se vydává jen v případě, že
+>
+> - a) dávka nebyla přiznána vůbec nebo v požadovaném rozsahu, nejde-li o případy uvedené v § 67 odst. 2 větě druhé,
+>
+> - b) dávka byla odejmuta, nejde-li o případ uvedený v § 67 odst. 2 větě druhé,
+>
+> - c) výplata dávky byla zastavena, nejde-li o případ uvedený v § 30 odst. 6, § 30a odst. 1, § 58 odst. 2 a v § 67 odst. 2 větě druhé,
+>
+> - d) jde o přeplatek na dávce, s výjimkou případu uvedeného v § 62 odst. 5,
+>
+> - e) přichází v úvahu více oprávněných a krajská pobočka Úřadu práce rozhoduje o tom, komu se bude dávka vyplácet, nebo bude-li krajská pobočka Úřadu práce rozhodovat o zvláštním příjemci podle [[#§ 59|§ 59]],
+>
+> - f) se rozhoduje o prominutí podmínky trvalého pobytu podle § 3 odst. 6,
+>
+> - g) jde o zamítnutí volby nároku rodiče na rodičovský příspěvek podle [[#§ 30|§ 30]].
+>
+> (2) Proti rozhodnutí o prominutí podmínky trvalého pobytu podle § 3 odst. 6 a proti rozhodnutí o odstranění tvrdosti zákona podle § 30c odst. 3 se nelze odvolat ani je nelze přezkoumat mimo odvolací řízení.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 67, § 30, § 30a, § 58, § 62, § 59, § 3, § 30c
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=d96e8cac32e207a2d0f5 -->
+
 ### § 70 — Oznámení o dávce; námitky
 
 > **§ 70**
@@ -1913,6 +3457,66 @@ Při přiznání dávky bez rozhodnutí obdrží žadatel oznámení; nesouhlas 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=9aba0ef052baed5512be generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 70
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Rozhoduje-li krajská pobočka Úřadu práce o dávce v případech, kdy se nevydává rozhodnutí, je povinna žadateli doručit písemné oznámení o dávce a její výši, není-li dále stanoveno jinak. Písemné oznámení o dávce se nedoručuje do vlastních rukou.
+>
+> (2) Proti postupu uvedenému v odstavci 1 lze uplatnit námitky do 15 dnů ode dne výplaty
+>
+> - a) první splátky rodičovského příspěvku po jeho přiznání nebo ode dne výplaty porodného nebo pohřebného,
+>
+> - b) první splátky rodičovského příspěvku po změně jeho výše, nebo
+>
+> - c) zbývající částky rodičovského příspěvku spolu s částkou náležející za předcházející kalendářní měsíc podle § 30 odst. 6,
+>
+> - d) zbývající částky rodičovského příspěvku podle § 30a odst. 1.
+>
+> (3) V případech podle § 67 odst. 2 věty druhé lze uplatnit námitky do 15 dnů ode dne první splátky dávky po změně její výše nebo ode dne odnětí nebo zastavení výplaty dávky.
+>
+> (4) Námitky se podávají písemně u příslušné krajské pobočky Úřadu práce, která dávku přiznala. Krajská pobočka Úřadu práce vydá do 30 dnů ode dne, kdy jí námitky došly, rozhodnutí o dávce. K námitkám, které byly podány opožděně, se nepřihlíží.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 30, § 30a, § 67
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=9aba0ef052baed5512be -->
+
 ### § 70a — Vyhotovování písemností
 
 > **§ 70a**
@@ -1962,6 +3566,52 @@ Písemnosti generované informačním systémem SSP nemusí nést vlastnoruční
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=c546e4bf098cb09cac51 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 70a — Vyhotovování písemností
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> Při vyhotovení písemností s použitím informačního systému o dávkách státní sociální podpory mohou být tyto písemnosti vydány s předtištěným razítkem úřadu a s předtištěným jménem, příjmením a funkcí oprávněné osoby.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=c546e4bf098cb09cac51 -->
+
 ### § 70b — Elektronické výzvy a rozhodnutí
 
 > **§ 70b**
@@ -2008,6 +3658,52 @@ Elektronické výzvy a rozhodnutí z informačního systému SSP nahrazují podp
 **Typicky rozhodné důkazy / podklady:** datová zpráva s dokumentem, validační protokol pečeti a razítka, systémové záznamy o vydání.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=ebb4261c57d1cae1fbed generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 70b
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> Pokud je výzva nebo rozhodnutí podle tohoto zákona vydáno elektronicky s použitím informačního systému dávky, nemusí obsahovat podpis úřední osoby s uvedením jejího jména, příjmení, funkce nebo služebního čísla a otisk úředního razítka; v takovém případě musí výzva nebo rozhodnutí obsahovat kvalifikovanou elektronickou pečeť s kvalifikovaným elektronickým časovým razítkem.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=ebb4261c57d1cae1fbed -->
 
 ### § 71 — Odvolací přezkum; odkladný účinek
 
@@ -2065,6 +3761,54 @@ Odvolání proti rozhodnutím poboček směřuje k MPSV a nemá odkladný účin
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=1ea99b159a0756c893c9 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 71
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Rozhodnutí vydaná podle tohoto zákona ve správním řízení krajskými pobočkami Úřadu práce přezkoumává Ministerstvo práce a sociálních věcí.
+>
+> (2) Odvolání nemá odkladný účinek.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=1ea99b159a0756c893c9 -->
+
 ### § 72 — Náklady řízení
 
 > **§ 72**
@@ -2114,6 +3858,52 @@ V řízeních o dávkách SSP si každý nese své náklady — náhradu nelze p
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=6837d80409e146eff65a generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 72 — Náklady řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> Orgány státní sociální podpory, Ministerstvo práce a sociálních věcí, účastníci řízení a osoby společně posuzované nemají nárok na náhradu nákladů vzniklých v řízení o dávkách.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=6837d80409e146eff65a -->
+
 ### § 73 — Výkon rozhodnutí; omezení
 
 > **§ 73**
@@ -2161,6 +3951,52 @@ Z dávek SSP lze exekučně postihnout jedině rodičovský příspěvek, a to p
 **Typicky rozhodné důkazy / podklady:** exekuční příkazy, potvrzení pobočky o dávkách, výpisy z účtu s identifikací plateb, výpočet nezabavitelné částky.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=eeaf0911cd3fceafe6f2 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 73
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> Výkonu rozhodnutí z dávek podléhá pouze rodičovský příspěvek, a to jen podle právních předpisů upravujících výkon rozhodnutí srážkou ze mzdy.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=eeaf0911cd3fceafe6f2 -->
 
 ### § 73a — Soudní přezkum; vyloučení
 
@@ -2224,3 +4060,48 @@ Rozhodnutí o prominutí podmínky trvalého pobytu a o odstranění tvrdosti z�
 ---
 
 > **Pokračování:** [05-casti5-7-prechodna-zaverecna.md](05-casti5-7-prechodna-zaverecna.md) — Části pátá až sedmá: přechodná, zmocňovací a závěrečná ustanovení.
+
+<!-- LEGAL-REVISION:BEGIN id=6bd71a96be30e8ae388b generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 73a — Soudní přezkum
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> Ze soudního přezkumu jsou vyloučena rozhodnutí o prominutí podmínky trvalého pobytu podle § 3 odst. 7 a rozhodnutí o odstranění tvrdosti zákona podle § 30c odst. 3.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 3, § 30c
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=6bd71a96be30e8ae388b -->

@@ -68,6 +68,52 @@ Samotný § 4 neříká, **které příjmy** se do výpočtu zahrnují — to up
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=39f3e4e0fced5bcccd5e generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 4
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> Příjem rozhodný pro přiznání dávky uvedené v § 2 písm. b) se stanoví jako měsíční průměr příjmů rodiny připadajících na rozhodné období (dále jen „rozhodný příjem“). Měsíční průměr příjmů rodiny se stanoví jako součet jednotlivých měsíčních průměrů příjmů oprávněné osoby a osob s ní společně posuzovaných.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 2
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=39f3e4e0fced5bcccd5e -->
+
 ### § 5 — Příjmy zahrnované do rozhodného příjmu
 
 > **§ 5**
@@ -124,6 +170,52 @@ Dynamický charakter odkazu znamená, že změna zákona o dávce státní soci�
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=b1566ef6f35d27e1877e generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 5
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> Za příjem se pro účely stanovení rozhodného příjmu podle tohoto zákona považují příjmy, které se považují za příjmy pro stanovení rozhodného příjmu podle zákona [[o dávce státní sociální pomoci|o dávce státní sociální pomoci]].
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=b1566ef6f35d27e1877e -->
+
 ### § 6 — Rozhodné období
 
 > **§ 6**
@@ -179,6 +271,52 @@ Rozhodné období pro porodné je vždy kalendářní čtvrtletí předcházejí
 **Typicky rozhodné důkazy / podklady:** rodný list dítěte (datum narození), potvrzení o příjmech rodiny za rozhodné čtvrtletí, doklady o ukončení/zahájení výdělečné činnosti.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=ca176377cea7eddd1c3a generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 6
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> Rozhodným obdobím, za které se zjišťuje rozhodný příjem, je kalendářní čtvrtletí předcházející kalendářnímu čtvrtletí, ve kterém se dítě narodilo.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=ca176377cea7eddd1c3a -->
 
 ### § 7 — Rodina a společně posuzované osoby
 
@@ -344,6 +482,104 @@ Odst. 9 taxativně vymezuje, která soudní rozhodnutí zakládají péči nahra
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=330f74e7af87326fe505 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 7
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Za rodinu se pro účely tohoto zákona považuje, není-li dále stanoveno jinak, oprávněná osoba a společně s ní posuzované osoby, a není-li těchto osob, považuje se za rodinu sama oprávněná osoba. Žádná z osob nemůže být posuzována jako oprávněná osoba nebo jako společně posuzovaná osoba současně ve více rodinách, jde-li o společně posuzované osoby pro účely porodného a rodičovského příspěvku.
+>
+> (2) Společně posuzovanými osobami jsou, není-li dále stanoveno jinak,
+>
+> - a) nezaopatřené děti ([[#§ 11|§ 11]]),
+>
+> - b) nezaopatřené děti ([[#§ 11|§ 11]]) a rodiče těchto dětí; za rodiče se považují i osoby, jimž byly nezaopatřené děti svěřeny do péče nahrazující péči rodičů na základě rozhodnutí příslušného orgánu, manžel, partner31a) rodiče nebo uvedené osoby, vdovec nebo vdova po rodiči nebo uvedené osobě a druh (družka) rodiče nebo uvedené osoby,
+>
+> - c) manželé, partneři31a) nebo druh a družka, nejde-li o rodiče posuzované podle písmene b),
+>
+> - d) nezaopatřené děti, jejich rodiče, pokud jsou nezaopatřenými dětmi a jsou osamělí, a rodiče [písmeno b)] těchto rodičů,
+>
+> pokud s oprávněnou osobou spolu trvale žijí a společně uhrazují náklady na své potřeby.
+>
+> (3) Podmínka, že osoby spolu trvale žijí a společně uhrazují náklady na své potřeby, se považuje vždy za splněnou, není-li dále stanoveno jinak, jde-li o
+>
+> - a) nezletilé nezaopatřené dítě a jeho rodiče [odstavec 2 písm. b)]; pokud rodiče dítěte uvedení v odstavci 2 písm. b) části věty před středníkem jsou rozvedeni, posuzuje se jako osoba společně posuzovaná s nezaopatřeným nezletilým dítětem rodič, s nímž dítě společně žije, a bylo-li uvedeným rodičům svěřeno dítě do péče obou rodičů podle zvláštního právního předpisu,7a) posuzuje se s nezaopatřeným nezletilým dítětem rodič určený na základě dohody těchto rodičů s tím, že tuto dohodu mohou rodiče změnit vždy jen k prvnímu dni kalendářního čtvrtletí,
+>
+> - b) zletilé nezaopatřené dítě a jeho rodiče, jestliže rodiče a dítě jsou v témže bytě hlášeni k trvalému pobytu;1c) ustanovení písmene a) části věty za středníkem přitom platí obdobně,
+>
+> - c) manželé, partneři žijící v registrovaném partnerství.
+>
+> (4) Je-li nezaopatřené dítě v plném přímém zaopatření ústavu (zařízení) pro péči o děti nebo mládež, považuje se za rodinu samo toto dítě. Za plné přímé zaopatření se považuje zaopatření v ústavu (zařízení) pro péči o děti nebo mládež, poskytuje-li tento ústav (zařízení) dětem stravování, ubytování a ošacení.
+>
+> (5) Krajská pobočka Úřadu práce může při rozhodování o dávkách v případech, kdy osoby uvedené v odstavci 3 písm. a) až c) spolu nejméně po dobu tří měsíců prokazatelně nežijí, rozhodnout, že se neposuzují jako osoby společně posuzované.
+>
+> (6) Za osamělého rodiče se pro účely tohoto zákona považuje rodič, který je svobodný, ovdovělý nebo rozvedený, pokud nežije s druhem. K druhovi (družce) se jako ke společně posuzované osobě přihlíží, jen žije-li s oprávněnou osobou (odstavec 1) nebo s osobou uvedenou v odstavci 2 alespoň tři měsíce. Za osamělého rodiče se nepovažuje rodič, který žije v registrovaném partnerství31a).
+>
+> (7) Společně posuzovanými osobami podle odstavců 2 a [[#§ 3|3]] jsou i osoby, které se přechodně z důvodů soustavné přípravy na budoucí povolání ([[#§ 12|§ 12]]), zdravotních nebo pracovních zdržují mimo místo, kde jsou hlášeny k trvalému pobytu.
+>
+> (8) Osoba, která je ve výkonu ochranného opatření zabezpečovací detence nebo je ve vazbě nebo ve výkonu trestu odnětí svobody, se nepovažuje za osobu společně posuzovanou po uplynutí prvního kalendářního měsíce trvání ochranného opatření zabezpečovací detence nebo vazby nebo výkonu trestu odnětí svobody. Navazuje-li na dobu vazby doba výkonu trestu odnětí svobody nebo výkonu ochranného opatření zabezpečovací detence, obě doby se pro stanovení kalendářního měsíce podle předchozí věty sčítají.
+>
+> (9) Za rozhodnutí příslušného orgánu o svěření dítěte do péče nahrazující péči rodičů se pro účely tohoto zákona považuje rozhodnutí soudu o
+>
+> - a) svěření dítěte do péče jiné osoby32),
+>
+> - b) osvojení dítěte33),
+>
+> - c) předání dítěte do péče budoucího osvojitele34),
+>
+> - d) předání dítěte osvojiteli do péče před osvojením35),
+>
+> - e) jmenování fyzické osoby poručníkem dítěte36),
+>
+> - f) svěření dítěte do pěstounské péče a do pěstounské péče na přechodnou dobu37),
+>
+> - g) svěření dítěte do předpěstounské péče zájemci o pěstounskou péči18),
+>
+> - h) předběžné nebo prozatímní úpravě poměrů dítěte80).
+>
+> (10) Stejně jako rozhodnutí příslušného orgánu podle odstavce 9 se pro nárok na dávky státní sociální podpory posuzuje, až do rozhodnutí soudu, podání návrhu soudu na zahájení soudního řízení o ustanovení osoby poručníkem dítěte, jestliže tato osoba o dítě, k němuž nemá vyživovací povinnost, osobně pečuje.
+>
+> (11) Stejně jako partner uvedený v odstavci 2 písm. b) a c), odstavci 3 písm. c) a § 31 odst. 1 se pro účely tohoto zákona posuzuje partner, se kterým občan členského státu Evropské unie uzavřel registrované partnerství na základě právních předpisů jiného členského státu Evropské unie.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 11, § 3, § 12, § 31
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=330f74e7af87326fe505 -->
+
 ### § 8 — Stanovení částek rozhodných pro nárok na dávky a jejich výši; životní minimum
 
 > **§ 8**
@@ -414,6 +650,56 @@ ZŽEM stanoví různé částky životního minima v závislosti na věku dítě
 **Typicky rozhodné důkazy / podklady:** rodné listy dětí (data narození), podklady o složení rodiny (§ 7), aktuální znění ZŽEM a valorizačního nařízení vlády, výpočtový list úřadu práce.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=994aeb6f7d12ec90b06e generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 8 — Stanovení částek rozhodných pro nárok na dávky a jejich výši
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Pro nárok na dávky nebo jejich výši se částkou životního minima rozumí částka životního minima stanovená zákonem [[o životním a existenčním minimu|o životním a existenčním minimu]]8). Závisí-li stanovení částky podle věty první na počtu osob, berou se v úvahu osoby společně posuzované uvedené v [[#§ 7|§ 7]]. Nestanoví-li tento zákon jinak, rozumí se částkou životního minima posuzované osoby částka, která by příslušela této osobě též s ohledem na pořadí osoby při posuzování podle zákona [[o životním a existenčním minimu|o životním a existenčním minimu]]8).
+>
+> (2) Závisí-li nárok na dávku nebo její výše na životním minimu dítěte, rozumí se částkou životního minima dítěte částka životního minima nezaopatřeného dítěte stanovená ve druhém nebo dalším pořadí (dále jen „částka životního minima dítěte“).
+>
+> (3) Věk dítěte rozhodný podle zákona [[o životním a existenčním minimu|o životním a existenčním minimu]]8) pro stanovení částek podle odstavce 1 je věk, kterého dítě dosáhne v kalendářním měsíci, za který dávka náleží.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 7
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=994aeb6f7d12ec90b06e -->
 
 ### Anomálie: chybějící § 9
 
@@ -500,6 +786,62 @@ Tato pravidla zajišťují srovnatelnost příjmů v různých měnách a zabra�
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=ce2f4d9ac46dc06602f3 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 10 — Výdělečná činnost
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Výdělečnou činností se rozumí činnost
+>
+> - a) v České republice, která zakládá účast na nemocenském pojištění,
+>
+> - b) osoby samostatně výdělečně činné; za osobu samostatně výdělečně činnou se pro účely tohoto zákona považuje osoba, která se za takovou považuje pro účely důchodového pojištění,38) nebo
+>
+> - c) vykonávaná v zahraničí za účelem dosažení příjmu.
+>
+> (2) Příjmy z výdělečné činnosti se pro účely tohoto zákona rozumí příjmy z činnosti uvedené v odstavci 1.
+>
+> (3) Je-li příjem uvedený v odstavci 1 vyplácen ze zahraničí, započte se v tom rozhodném období, v němž byl vyplacen. Je-li příjem uvedený v odstavci 1 vyplácen v cizí měně, přepočte se na českou měnu podle příslušného kurzu vyhlášeného Českou národní bankou31) platného k prvnímu dni rozhodného období, za které se zjišťuje rozhodný příjem, není-li dále stanoveno jinak. Pro přepočet měn, u nichž Česká národní banka nevyhlašuje příslušný kurz, se použije kurz této měny obvykle používaný bankami v České republice pro první den rozhodného období, za které se zjišťuje rozhodný příjem. Je-li příjem vyplacený v cizí měně předmětem daně z příjmů podle [[zákona o daních z příjmů|zákona o daních z příjmů]]3), přepočte se na českou měnu způsobem stanoveným pro účely daně z příjmů.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=ce2f4d9ac46dc06602f3 -->
+
 ### § 11 — Nezaopatřené dítě
 
 > **§ 11**
@@ -577,6 +919,60 @@ Nezaopatřenost posuzuj dvoukrokově: (1) věkový rámec (do skončení povinn�
 **Typicky rozhodné důkazy / podklady:** potvrzení o studiu / rozhodnutí o přerušení studia, lékařské zprávy, posudek OSSZ o zdravotním stavu, rozhodnutí o invalidním důchodu a jeho stupni, rodný list (věk).
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=e13e6890553e67e6fa43 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 11 — Nezaopatřené dítě
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Za nezaopatřené dítě se pro účely tohoto zákona považuje dítě do skončení povinné školní docházky, a poté, nejdéle však do 26. roku věku, jestliže
+>
+> - a) se soustavně připravuje na budoucí povolání (§ 12 až 15), nebo
+>
+> - b) se nemůže soustavně připravovat na budoucí povolání nebo vykonávat výdělečnou činnost pro nemoc nebo úraz, anebo
+>
+> - c) z důvodu dlouhodobě nepříznivého zdravotního stavu je neschopno vykonávat soustavnou výdělečnou činnost. Posuzování zdravotního stavu pro účely tohoto zákona upravuje zákon upravující organizaci a provádění sociálního zabezpečení58).
+>
+> (2) Za nezaopatřené dítě nelze však považovat dítě, které je poživatelem invalidního důchodu z důchodového pojištění pro invaliditu třetího stupně.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 12
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=e13e6890553e67e6fa43 -->
 
 ### § 12 — Soustavná příprava dítěte na budoucí povolání
 
@@ -688,6 +1084,90 @@ Při posuzování soustavné přípravy postupuj: (1) podřaď studium pod někt
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=a1bdb88defddd1defe8f generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 12 — Soustavná příprava dítěte na budoucí povolání
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Za soustavnou přípravu dítěte na budoucí povolání se považuje:
+>
+> - a) studium na středních a vysokých školách v České republice,10) s výjimkou
+>
+> - 1. studia za trvání služebního poměru příslušníků bezpečnostních sborů a vojáků z povolání,
+>
+> - 2. dálkového, distančního, večerního nebo kombinovaného studia na středních školách, je-li dítě v době takového studia výdělečně činno podle [[#§ 10|§ 10]] nebo má-li v době takového studia nárok na podporu v nezaměstnanosti nebo podporu při rekvalifikaci,
+>
+> - b) teoretická a praktická příprava pro zaměstnání nebo jinou výdělečnou činnost pro osoby se zdravotním postižením38a) prováděná podle předpisů [[o zaměstnanosti|o zaměstnanosti]]10a),
+>
+> - c) studium na středních nebo vysokých školách v cizině, pokud podle rozhodnutí Ministerstva školství, mládeže a tělovýchovy je postaveno na roveň studia na středních nebo vysokých školách v České republice; výjimky podle písmene a) bodů 1 a [[#§ 2|2]] platí obdobně,
+>
+> - d) studium na zahraniční vysoké škole, uskutečňované na území České republiky, pokud je podle rozhodnutí Ministerstva školství, mládeže a tělovýchovy pro účely státní sociální podpory postaveno na roveň studia na vysokých školách v České republice,
+>
+> - e) studium ve vysokoškolském studijním programu zahraniční vysoké školy, uskutečňovaném na území České republiky v rámci spolupráce s danou zahraniční vysokou školou českou právnickou osobou (dále jen „pobočka zahraniční vysoké školy“), pokud je takové studium podle rozhodnutí Ministerstva školství, mládeže a tělovýchovy pro účely státní sociální podpory postaveno na roveň studia na vysokých školách v České republice,
+>
+> - f) studium v České republice, které je podle [[#§ 15|§ 15]] svým rozsahem a obsahem postaveno na roveň studiu na školách uvedených v písmenu a) a uskutečňuje se v jednoletých kurzech cizích jazyků s denní výukou v rozsahu stanoveném prováděcím právním předpisem a uskutečňovaných právnickými a fyzickými osobami pro osoby, které úspěšně vykonaly první maturitní zkoušku nebo absolutorium v konzervatoři v kalendářním roce, ve kterém zahajují toto studium,
+>
+> - g) studium uskutečňované podle zahraničních středoškolských vzdělávacích programů vzdělávacími institucemi působícími v České republice v případě, že
+>
+> - 1. vzdělávací instituce je právnickou osobou se sídlem, svou ústřední správou nebo hlavním místem své podnikatelské činnosti na území členského státu Evropské unie, nebo byla zřízena nebo založena podle práva členského státu Evropské unie, pokud je v této vzdělávací instituci a v daném vzdělávacím programu Ministerstvem školství, mládeže a tělovýchovy povoleno plnění povinné školní docházky podle [[školského zákona|školského zákona]]64), nebo
+>
+> - 2. se uskutečňuje ve vzdělávacích institucích zřízených na území České republiky při diplomatických misích nebo konzulárních úřadech cizích států,
+>
+> - h) příprava k přijetí za člena řádu nebo obdobného společenství církve nebo náboženské společnosti registrované podle zákona o církvích a náboženských společnostech, která trvá nejméně 1 rok, nejvýše však po dobu 2 let,
+>
+> - i) vzdělávání v diagnostických třídách diagnostických ústavů65).
+>
+> (2) Studiem na středních školách podle odstavce 1 se pro účely tohoto zákona rozumí studium
+>
+> - a) na středních školách a konzervatořích,39) zapsaných do rejstříku škol a školských zařízení,40)
+>
+> - b) na středních školách zřizovaných ministerstvy obrany, vnitra a spravedlnosti,41)
+>
+> - c) na vyšších odborných školách42) zapsaných do rejstříku škol a školských zařízení.40)
+>
+> (3) Studiem na vysokých školách podle odstavce 1 se pro účely tohoto zákona rozumí studium na vysokých školách v bakalářském, magisterském a doktorském studijním programu.43)
+>
+> (4) Při rozhodování ve věcech podle odstavce 1 písm. c), d) nebo e) se pravidla stanovená zákonem [[o organizaci a provádění sociálního zabezpečení|o organizaci a provádění sociálního zabezpečení]] pro řízení o postavení studia na středních, vyšších odborných nebo vysokých školách v cizině nebo studia na zahraničních vysokých školách nebo v pobočkách zahraničních vysokých škol na území České republiky na roveň studia na středních, vyšších odborných nebo vysokých školách v České republice pro účely důchodového pojištění použijí obdobně.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 10, § 2, § 15
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=a1bdb88defddd1defe8f -->
+
 ### § 13 — Soustavná příprava dítěte na budoucí povolání na střední škole
 
 > **§ 13**
@@ -781,6 +1261,72 @@ U středoškoláka hlídej tři časové úseky: začátek studia (odst. 1), mez
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=40e3f29c44b79c1d5fde generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 13 — Soustavná příprava dítěte na budoucí povolání na střední škole
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Soustavná příprava dítěte na budoucí povolání na střední škole (§ 12 odst. 2) začíná nejdříve od počátku školního roku prvního ročníku školy. Jestliže žák začal plnit studijní povinnosti před tímto dnem, začíná jeho soustavná příprava na budoucí povolání dnem, kdy začal tyto povinnosti plnit.
+>
+> (2) Za soustavnou přípravu dítěte na budoucí povolání na střední škole se považuje také
+>
+> - a) doba od skončení výuky v jednom školním roce do počátku následujícího školního roku, jestliže dítě pokračuje bez přerušení v dalším studiu,
+>
+> - b) doba od úspěšného vykonání závěrečné nebo maturitní zkoušky, je-li tato zkouška konána v květnu nebo červnu, do konce období školního vyučování školního roku,44) v němž byla taková zkouška konána; to platí též, bylo-li v květnu nebo červnu konáno absolutorium;
+>
+> - c) doba školních prázdnin bezprostředně navazujících na skončení studia45) nebo dobu uvedenou v písmenu b), není-li dále stanoveno jinak.
+>
+> (3) Dobu školních prázdnin uvedenou v odstavci 2 písm. c) nelze považovat za soustavnou přípravu dítěte na budoucí povolání na střední škole, jestliže
+>
+> - a) dítě vykonávalo po celý kalendářní měsíc výdělečnou činnost podle [[#§ 10|§ 10]],
+>
+> - b) dítě bylo po celý kalendářní měsíc vedeno v evidenci uchazečů o zaměstnání,
+>
+> - c) výdělečná činnost uvedená v písmenu a) a vedení v evidenci uchazečů o zaměstnání na sebe v průběhu kalendářního měsíce navazují tak, že trvají po celý kalendářní měsíc,
+>
+> - d) poslední ročník studia probíhal za trvání služebního poměru.46)
+>
+> Omezení uvedené v písmenech a) až c) neplatí, stalo-li se dítě studentem vysoké školy v kalendářním roce, v němž ukončilo soustavnou přípravu na povolání na střední škole.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 12, § 10
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=40e3f29c44b79c1d5fde -->
+
 ### § 14 — Soustavná příprava dítěte na budoucí povolání na vysoké škole
 
 > **§ 14**
@@ -850,6 +1396,62 @@ U vysokoškoláka rozlišuj čtyři režimy: vlastní studium (odst. 1, zápis�
 **Typicky rozhodné důkazy / podklady:** doklad o vykonání poslední části státní zkoušky (datum), potvrzení o zápisu do navazujícího studia, rozhodnutí o přerušení studia, doklady o mateřské/rodičovské dovolené, pracovní smlouvy, potvrzení ÚP o evidenci.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=af0144ef67b31b1fc909 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 14 — Soustavná příprava dítěte na budoucí povolání na vysoké škole
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Soustavná příprava dítěte na budoucí povolání na vysoké škole (§ 12 odst. 3) začíná nejdříve dnem, kdy se dítě stává studentem vysoké školy, a končí dnem, kdy dítě ukončilo vysokoškolské studium.
+>
+> (2) Za soustavnou přípravu dítěte na budoucí povolání se považuje také
+>
+> - a) doba od skončení studia na střední škole do dne, kdy se dítě stalo studentem vysoké školy, jestliže dítě pokračuje bez přerušení v dalším studiu,
+>
+> - b) kalendářní měsíc, v němž dítě ukončilo řádně10b) studium na vysoké škole, a dále kalendářní měsíc následující po kalendářním měsíci, v němž dítě ukončilo řádně10b) studium na vysoké škole, pokud dítě nevykonává po celý tento měsíc výdělečnou činnost podle [[#§ 10|§ 10]] ani není po celý kalendářní měsíc vedeno v evidenci uchazečů o zaměstnání,
+>
+> - c) doba od ukončení studia na vysoké škole do dne, kdy se dítě stalo studentem téže nebo jiné vysoké školy, pokud studium na téže nebo jiné vysoké škole bezprostředně navazuje na ukončení studia na vysoké škole, nejdéle však doba tří kalendářních měsíců následujících po kalendářním měsíci, v němž dítě ukončilo studium na vysoké škole,
+>
+> - d) doba přerušení studia na vysoké škole, po kterou by jinak trvala mateřská nebo rodičovská dovolená10c).
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 12, § 10
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=af0144ef67b31b1fc909 -->
 
 ### § 15 — Jednoletý kurz cizích jazyků — podmínky soustavné přípravy
 
@@ -949,6 +1551,82 @@ Jazykový kurz zakládá nezaopatřenost jen při současném splnění tří po
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=f1d4f7192278917f4481 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 15
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Vzdělávací instituce a osoby, které uskutečňují studium podle § 12 odst. 1 písm. f) (dále jen „vzdělávací instituce“), jsou uvedeny v seznamu vzdělávacích institucí poskytujících jednoleté kurzy cizích jazyků s denní výukou (dále jen „seznam“), který vede Ministerstvo školství, mládeže a tělovýchovy a ve spolupráci s Ministerstvem práce a sociálních věcí vzdělávací instituce do seznamu zařazuje. Seznam obsahuje identifikační údaje vzdělávací instituce, označení studia podle § 12 odst. 1 písm. f), datum zařazení do seznamu a datum ukončení platnosti zařazení. Seznam se zveřejňuje v elektronické podobě způsobem umožňujícím dálkový přístup.
+>
+> (2) Zařazení do seznamu je platné po dobu 3 let od účinnosti rozhodnutí o zařazení do seznamu podle odstavce 1, neskončí-li platnost zařazení dříve v souladu s odstavcem 6.
+>
+> (3) Při zařazování do seznamu podle odstavce 1 se posuzuje zejména obsah a rozsah studia, splnění podmínek odborné a pedagogické způsobilosti osob, které se podílejí na vzdělávání, a splnění náležitostí žádosti stanovených v prováděcím právním předpise.
+>
+> (4) Vzdělávací instituce se do seznamu nezařadí, jestliže
+>
+> - a) k žádosti nepřiložila doklady stanovené v prováděcím právním předpise,
+>
+> - b) v žádosti uvedla nepravdivé nebo neúplné údaje a ve stanovené lhůtě je neopravila nebo nedoplnila,
+>
+> - c) nejsou dány předpoklady pro řádné uskutečňování studia po stránce personální nebo materiální,
+>
+> - d) uskutečňování studia by nebylo v souladu s právními předpisy.
+>
+> (5) Činnost vzdělávacích institucí je podle potřeby kontrolována orgánem, který ji do seznamu zařadil, při uskutečňování studia podle § 12 odst. 1 písm. f) v rozsahu hledisek uvedených v odstavci 3.
+>
+> (6) Orgán, který vzdělávací instituci do seznamu zařadil, ji ze seznamu vyřadí, jestliže
+>
+> - a) v její činnosti budou zjištěny nedostatky závažného charakteru,
+>
+> - b) nesplňuje podmínky, za nichž jí bylo rozhodnutí uděleno,
+>
+> - c) uvedla nebo uvádí nepravdivé, zkreslené nebo klamavé informace o studiu,
+>
+> - d) odmítne podrobit se kontrole plnění podmínek podle odstavce 5,
+>
+> - e) o to písemně požádá.
+>
+> (7) Ministerstvo školství, mládeže a tělovýchovy v dohodě s Ministerstvem práce a sociálních věcí stanoví prováděcím právním předpisem náležitosti a termíny předložení žádosti o zápis do seznamu, doklady k žádosti, obsah, rozsah a organizaci studia, podmínky odborné a pedagogické způsobilosti osob, které se budou podílet na zajišťování studia podle § 12 odst. 1 písm. f), materiálně technické podmínky prostor, ve kterých se bude uskutečňovat studium, podmínky ukončování studia, obsah a způsob vedení dokumentace, způsob a termíny předávání údajů z dokumentace Ministerstvu školství, mládeže a tělovýchovy.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 12
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f1d4f7192278917f4481 -->
+
 ### § 16 — Povinná školní docházka
 
 > **§ 16**
@@ -1022,3 +1700,58 @@ Fikce se neuplatní, **pokud dítě v době prázdnin vykonávalo výdělečnou 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=6cb28c37eea7a9a0b064 generator=2026-07-17.4 source_sha256=30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402 -->
+#### Revizní doplnění k § 16
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1995/117-1995 Zákon o státní sociální podpoře.md`; identifikátor verze: `SB-1995-00117_2026-01-01`; SHA-256: `30bddd58170ffd5aa874fc18468e9c2f44fadaa8465992efa15d4a69bc286402`.
+
+##### Znění ustanovení
+
+> (1) Za povinnou školní docházku11) se pro účely tohoto zákona považuje též
+>
+> - a) pokračování žáků, kteří po splnění povinné školní docházky nezískali základní vzdělání, v základním vzdělávání,11a)
+>
+> - b) desátý ročník základního vzdělávání v základní škole speciální,11b)
+>
+> - c) pokračování žáků se zdravotním postižením v základním vzdělávání,11c)
+>
+> - d) kurz pro získání základního vzdělání organizovaný základní nebo střední školou ve formě denní výuky, který navštěvují osoby mladší 26 let, které nezískaly základní vzdělání.11d)
+>
+> (2) Za povinnou školní docházku se považuje též období školních prázdnin bezprostředně navazující na ukončení období školního vyučování školního roku, v němž dítě dovrší poslední rok povinné školní docházky. Dobu školních prázdnin uvedenou ve větě první nelze považovat za povinnou školní docházku, jestliže dítě v této době vykonávalo výdělečnou činnost nebo bylo po celý kalendářní měsíc vedeno v evidenci uchazečů o zaměstnání. Věta druhá neplatí, pokračuje-li dítě po skončení výuky v uvedeném školním roce v soustavné přípravě na budoucí povolání.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=6cb28c37eea7a9a0b064 -->
